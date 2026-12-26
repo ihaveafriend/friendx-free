@@ -1,0 +1,1632 @@
+[
+  {
+    "id": "github-copilot-free",
+    "title": "GitHub Copilot 免费版（每月 2,000 次补全，聊天/Agent 有限）",
+    "vendor": "GitHub",
+    "category": "编程 / Agent",
+    "value": "la",
+    "value_label": "拉",
+    "difficulty": "easy",
+    "difficulty_label": "易",
+    "status": "active",
+    "status_label": "有效",
+    "summary": "免绑卡的个人免费档：每月 2,000 次代码补全，聊天及 Agent 使用受 GitHub AI Credits 限制。具体免费聊天额度以账号内显示为准，不再承诺旧版 50 次对话。",
+    "claim_url": "https://github.com/features/copilot/plans",
+    "verified_at": "2026-12-25T13:36:00+08:00",
+    "updated_at": "2026-12-25T13:36:00+08:00",
+    "sources": [
+      {
+        "author": "GitHub 官方套餐页",
+        "url": "https://github.com/features/copilot/plans"
+      },
+      {
+        "author": "GitHub Copilot 官方文档",
+        "url": "https://docs.github.com/en/copilot/get-started/plans"
+      },
+      {
+        "author": "GitHub 贸易管制说明",
+        "url": "https://docs.github.com/en/site-policy/other-site-policies/github-and-trade-controls"
+      },
+      {
+        "author": "社区用户反馈（自述，非官方证明）",
+        "url": "https://www.reddit.com/r/GithubCopilot/comments/1qjd7vh/new_to_github_copilot_chat_will_i_get_these_on/"
+      }
+    ],
+    "guide": {
+      "prerequisites": [
+        "一个普通 GitHub 个人账号（无需信用卡、无需学生认证）",
+        "不在受出口管制地区"
+      ],
+      "steps": [
+        "打开直达链接 https://github.com/features/copilot/plans 并登录 GitHub 账号。",
+        "找到 Free ($0) 档位，点击「Get started for free」。",
+        "在 VS Code 或 GitHub Copilot 设置中授权启用，立即生效。"
+      ],
+      "human_required_at": "仅当 GitHub 账号未登录或触发 2FA 二次验证时需主人协助登录。",
+      "success_signal": "GitHub 账号 Copilot 设置页显示「GitHub Copilot Free」且 IDE 右下角 Copilot 图标点亮。",
+      "pitfalls": "聊天与 Agent 用量按新版 AI credits，不能按 50 次固定对话计算。勿升级或购买额外额度；达到免费限额即停止，官方未注明免费计划截止。\n社区反馈（用户自述）：2026 年 1 月有用户自述免费账户 Copilot Chat 给出了可应用的修复代码；近期套餐已变化，旧反馈不能证明当前额度。",
+      "human_quick_card": "GitHub Copilot Free：免绑卡，每月 2,000 次补全，聊天/Agent 有限。\n直达：https://github.com/features/copilot/plans\n登录 GitHub，选 Free，核对账户内额度后使用。"
+    },
+    "community_feedback": {
+      "sources": [
+        "https://www.reddit.com/r/GithubCopilot/comments/1qjd7vh/new_to_github_copilot_chat_will_i_get_these_on/"
+      ],
+      "summary": "2026 年 1 月有用户自述免费账户 Copilot Chat 给出了可应用的修复代码；近期套餐已变化，旧反馈不能证明当前额度。",
+      "status": "历史成功，当前待核验"
+    },
+    "gates": {
+      "card_required": "no",
+      "eligibility_required": "no",
+      "restricted_account": "no",
+      "payment_required": "no"
+    },
+    "title_en": "GitHub Copilot Free: 2,000 completions/month",
+    "summary_en": "Free personal plan; chat and agents have limited AI credits, not a fixed 50 chats.",
+    "guide_en": {
+      "prerequisites": [
+        "Personal GitHub account; service must be available in your region."
+      ],
+      "steps": [
+        "Open the official plan page and choose Free.",
+        "Sign in and enable Copilot in a supported editor.",
+        "Confirm the account is on Free and test a small completion."
+      ],
+      "human_required_at": "Stop for owner-controlled login or verification; never enter payment details or bypass eligibility.",
+      "success_signal": "Copilot Free is shown and a completion works.",
+      "pitfalls": "Do not upgrade or purchase credits; chat and agents are separately limited. No announced end date.",
+      "human_quick_card": "GitHub Copilot Free: 2,000 completions/month\nFree personal plan; chat and agents have limited AI credits, not a fixed 50 chats.\nOpen the official plan page and choose Free."
+    }
+  },
+  {
+    "id": "gemini-ai-studio-free",
+    "title": "Google AI Studio / Gemini API 免费层（免绑卡直接拿 Key）",
+    "vendor": "Google",
+    "category": "免费 API / 算力",
+    "value": "la",
+    "value_label": "拉",
+    "difficulty": "easy",
+    "difficulty_label": "易",
+    "status": "active",
+    "status_label": "有效",
+    "summary": "新 Google 账号免绑卡直接生成 Gemini API Key，免费层开放多款主力 Flash/Pro 模型用于开发与 Agent 调用，非常适合零成本跑自动化任务。",
+    "claim_url": "https://aistudio.google.com/apikey",
+    "verified_at": "2026-12-25T04:55:00+08:00",
+    "updated_at": "2026-12-25T04:55:00+08:00",
+    "sources": [
+      {
+        "author": "Google AI Studio API Key 入口",
+        "url": "https://aistudio.google.com/apikey"
+      },
+      {
+        "author": "Gemini API 官方定价与免费层",
+        "url": "https://aistudio.google.com/docs/pricing"
+      },
+      {
+        "author": "Google AI Studio 计费说明",
+        "url": "https://aistudio.google.com/docs/billing"
+      },
+      {
+        "author": "社区用户反馈（自述，非官方证明）",
+        "url": "https://discuss.ai.google.dev/t/dont-pay-for-gemini-api-the-free-tier-is-currently-the-premium-experience/119834"
+      }
+    ],
+    "guide": {
+      "prerequisites": [
+        "一个可正常访问 Google AI Studio 的 Google 账号（免绑卡）"
+      ],
+      "steps": [
+        "打开 https://aistudio.google.com/apikey 登录 Google 账号。",
+        "点击「Create API key」创建或选择默认项目。",
+        "复制生成的 API Key，在环境变量中配置 GEMINI_API_KEY 即可调用免费层模型。"
+      ],
+      "human_required_at": "若 Google 账号需二次验证或地区受限，需主人完成登录确认。",
+      "success_signal": "页面弹出以 AIza 开头的 API Key，且用 curl 调用 models 列表接口返回 HTTP 200。",
+      "pitfalls": "免费层有 RPM/RPD 速率限制，且免费层提示词可能被 Google 用于改进产品，切勿传入敏感隐私或密钥；未主动开通结算不会产生费用。\n社区反馈（用户自述）：开发者论坛用户称换回免费 AI Studio 后恢复正常；属于历史用户自述，不代表当前免费 API Key 每个地区都可用。",
+      "human_quick_card": "【Gemini API 免费层】免绑卡直接生成免费 API Key。\n直达：https://aistudio.google.com/apikey\n步骤：登 Google 账号 → 点 Create API key → 复制 Key 给 Agent 即可。"
+    },
+    "community_feedback": {
+      "sources": [
+        "https://discuss.ai.google.dev/t/dont-pay-for-gemini-api-the-free-tier-is-currently-the-premium-experience/119834"
+      ],
+      "summary": "开发者论坛用户称换回免费 AI Studio 后恢复正常；属于历史用户自述，不代表当前免费 API Key 每个地区都可用。",
+      "status": "历史成功，当前待核验"
+    },
+    "gates": {
+      "card_required": "no",
+      "eligibility_required": "no",
+      "restricted_account": "no",
+      "payment_required": "no"
+    },
+    "title_en": "Google AI Studio / Gemini API free tier",
+    "summary_en": "Free eligible Gemini models with rate limits; no paid billing required for the free tier.",
+    "guide_en": {
+      "prerequisites": [
+        "Ordinary Google account and supported service region."
+      ],
+      "steps": [
+        "Open Google AI Studio and sign in.",
+        "Create a key for a project with billing disabled.",
+        "Choose an eligible free-tier model and test a non-sensitive prompt."
+      ],
+      "human_required_at": "Stop for owner-controlled login or verification; never enter payment details or bypass eligibility.",
+      "success_signal": "Free-tier project returns a valid model response.",
+      "pitfalls": "Do not enable billing; model limits and availability change. Free prompts may be used to improve products.",
+      "human_quick_card": "Google AI Studio / Gemini API free tier\nFree eligible Gemini models with rate limits; no paid billing required for the free tier.\nOpen Google AI Studio and sign in."
+    }
+  },
+  {
+    "id": "cloudflare-workers-ai-free",
+    "title": "Cloudflare Workers AI：每日 10,000 Neurons，可免费语音转文字",
+    "vendor": "Cloudflare",
+    "category": "免费 API / 算力",
+    "value": "hang",
+    "value_label": "夯",
+    "difficulty": "easy",
+    "difficulty_label": "易",
+    "status": "active",
+    "status_label": "有效",
+    "summary": "免绑卡 Workers Free 每日共享 10,000 Neurons。以 Whisper large-v3-turbo 每分钟 46.63 单位计算，全部用于语音转文字时约 214 分钟/日；也支持部分文本模型与 embedding。不是独立的语音额度。",
+    "claim_url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+    "verified_at": "2026-12-25T15:18:00+08:00",
+    "updated_at": "2026-12-25T15:18:00+08:00",
+    "sources": [
+      {
+        "author": "Cloudflare Workers AI 官方定价",
+        "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/"
+      },
+      {
+        "author": "Cloudflare 官方免费入口",
+        "url": "https://www.cloudflare.com/products/workers-ai/"
+      },
+      {
+        "author": "社区用户反馈（自述，非官方证明）",
+        "url": "https://www.reddit.com/r/CloudFlare/comments/1ypb8fs/how_i_squeezed_cloudflares_free_tier_workers/"
+      },
+      {
+        "author": "社区用户反馈（自述，非官方证明）",
+        "url": "https://github.com/syuchua/erebus"
+      }
+    ],
+    "guide": {
+      "prerequisites": [
+        "一个免费 Cloudflare 账号（邮箱注册即可，免绑卡）"
+      ],
+      "steps": [
+        "注册或登录 Cloudflare，确认 Workers Free。",
+        "进入 Workers AI 官方文档或后台，生成仅具有 Workers AI 权限的 API Token。",
+        "选择免费可用的 Whisper large-v3-turbo，用一段获授权的测试音频核验转写；每天北京时间 08:00 官方额度重置。"
+      ],
+      "human_required_at": "仅在首次注册 Cloudflare 账号遇到邮箱验证或人机校验时需主人配合。",
+      "success_signal": "Whisper large-v3-turbo 返回正常文字，并且账户显示仍为 Workers Free，未发生付费。",
+      "pitfalls": "所有模型共享每日 10,000 Neurons；部分前沿模型（如 Kimi K2.6、GLM 5.3、DeepSeek V4.1 Flash 等）需付费方式，不可当作免费。免费档超额官方说明会报错；有用户反馈实际重置/执行差异，留意后台。勿升级或预付 AI Gateway credits；官方未注明免费计划期限。\n社区反馈（用户自述）：开发者公开自述已用 Workers Free 的 Whisper large-v3-turbo 转写 Telegram 语音消息与网页录音，并给出公开项目 Erebus；也使用 BGE-M3 嵌入。其主推理另用自带模型 Key，不能推断免费前沿编码模型可用。本条夯针对上述有证据的轻量场景，不代表本站亲测。",
+      "human_quick_card": "Cloudflare Workers AI：免绑卡，10,000 Neurons/日（Whisper 转写约 214 分钟仅为全部额度用于转写的计算值）。\n直达：https://developers.cloudflare.com/workers-ai/platform/pricing/\n登录 Cloudflare，确认 Free，再用 Whisper 免费转写测试。"
+    },
+    "community_feedback": {
+      "sources": [
+        "https://www.reddit.com/r/CloudFlare/comments/1ypb8fs/how_i_squeezed_cloudflares_free_tier_workers/",
+        "https://github.com/syuchua/erebus"
+      ],
+      "summary": "开发者公开自述已用 Workers Free 的 Whisper large-v3-turbo 转写 Telegram 语音消息与网页录音，并给出公开项目 Erebus；也使用 BGE-M3 嵌入。其主推理另用自带模型 Key，不能推断免费前沿编码模型可用。本条夯针对上述有证据的轻量场景，不代表本站亲测。",
+      "status": "有成功自述"
+    },
+    "gates": {
+      "card_required": "no",
+      "eligibility_required": "no",
+      "restricted_account": "no",
+      "payment_required": "no"
+    },
+    "title_en": "Cloudflare Workers AI: 10,000 Neurons/day, including speech transcription",
+    "summary_en": "Shared free compute budget; Whisper large-v3-turbo could transcribe about 214 audio minutes/day if it uses the entire allowance.",
+    "guide_en": {
+      "prerequisites": [
+        "Ordinary Cloudflare Free account."
+      ],
+      "steps": [
+        "Open Workers AI and confirm Workers Free.",
+        "Create a scoped Workers AI API token.",
+        "Use the Whisper model with an authorized test audio clip."
+      ],
+      "human_required_at": "Stop for owner-controlled login or verification; never enter payment details or bypass eligibility.",
+      "success_signal": "Transcription succeeds on Workers Free with no payment.",
+      "pitfalls": "Shared allowance resets at 00:00 UTC. Some frontier models require paid billing. Do not upgrade or add AI Gateway credits.",
+      "human_quick_card": "Cloudflare Workers AI: 10,000 Neurons/day, including speech transcription\nShared free compute budget; Whisper large-v3-turbo could transcribe about 214 audio minutes/day if it uses the entire allowance.\nOpen Workers AI and confirm Workers Free."
+    }
+  },
+  {
+    "id": "groq-api-free",
+    "title": "Groq 高速大模型 API 免费开发者层级",
+    "vendor": "Groq",
+    "category": "免费 API / 算力",
+    "value": "la",
+    "value_label": "拉",
+    "difficulty": "easy",
+    "difficulty_label": "易",
+    "status": "active",
+    "status_label": "有效",
+    "summary": "免绑卡注册即领 OpenAI 兼容 API Key，提供极速推理（Llama、Qwen、Whisper 等），免费层按分钟/每日 Token 限速，非常适合做 Agent 快速路由、摘要与语音转写。",
+    "claim_url": "https://console.groq.com/keys",
+    "verified_at": "2026-12-25T04:45:00+08:00",
+    "updated_at": "2026-12-25T04:45:00+08:00",
+    "sources": [
+      {
+        "author": "Groq 控制台 API Keys",
+        "url": "https://console.groq.com/keys"
+      },
+      {
+        "author": "Groq 官方免费层限速表",
+        "url": "https://console.groq.com/docs/rate-limits"
+      }
+    ],
+    "guide": {
+      "prerequisites": [
+        "邮箱或 GitHub / Google 账号（免绑卡）"
+      ],
+      "steps": [
+        "打开 https://console.groq.com/keys 并使用邮箱/GitHub/Google 登录。",
+        "点击「Create API Key」，输入名称后立即复制 gsk_ 开头的密钥。",
+        "按 OpenAI 兼容格式指向 https://api.groq.com/openai/v1 即可调用。"
+      ],
+      "human_required_at": "仅在登录遇到 OAuth 或邮箱验证码时需主人确认。",
+      "success_signal": "成功拿到 gsk_ 开头 Key，并能在 1 秒内收到 chat/completions 响应。",
+      "pitfalls": "免费层按模型分别设 RPM/TPM/RPD 上限，触发 429 后等待重置即可，不绑卡绝无扣费风险。",
+      "human_quick_card": "【Groq 高速 API 免费层】免绑卡拿 OpenAI 兼容极速推理 Key。\n直达：https://console.groq.com/keys\n步骤：登 Groq 控制台 → Create API Key → 复制 gsk_ 密钥即可用。"
+    },
+    "community_feedback": {
+      "sources": [],
+      "summary": "",
+      "status": "待核验"
+    },
+    "gates": {
+      "card_required": "no",
+      "eligibility_required": "no",
+      "restricted_account": "no",
+      "payment_required": "no"
+    },
+    "title_en": "Groq free developer API",
+    "summary_en": "Free rate-limited inference for eligible models; useful for lightweight agent tasks.",
+    "guide_en": {
+      "prerequisites": [
+        "Ordinary email, Google or GitHub account in supported region."
+      ],
+      "steps": [
+        "Open Groq developer console.",
+        "Generate a free API key and check the model's rate limits.",
+        "Run a small non-sensitive inference request."
+      ],
+      "human_required_at": "Stop for owner-controlled login or verification; never enter payment details or bypass eligibility.",
+      "success_signal": "The free key returns a valid response.",
+      "pitfalls": "Limits vary by model; stop on 429 until reset; avoid upgrading.",
+      "human_quick_card": "Groq free developer API\nFree rate-limited inference for eligible models; useful for lightweight agent tasks.\nOpen Groq developer console."
+    }
+  },
+  {
+    "id": "openrouter-free-models",
+    "title": "OpenRouter :free 免费模型池每日调用额度",
+    "vendor": "OpenRouter",
+    "category": "免费 API / 算力",
+    "value": "hang",
+    "value_label": "夯",
+    "difficulty": "easy",
+    "difficulty_label": "易",
+    "status": "active",
+    "status_label": "有效",
+    "summary": "免绑卡注册即拿统一 OpenAI 兼容 API Key，直接调用所有后缀带 :free 的免费模型（零余额账户每日 50 次请求，充过 $10 后提升至每日 1,000 次免费请求），适合 Agent 备用兜底。",
+    "claim_url": "https://openrouter.ai/models?max_price=0",
+    "verified_at": "2026-12-25T04:40:00+08:00",
+    "updated_at": "2026-12-25T04:40:00+08:00",
+    "sources": [
+      {
+        "author": "OpenRouter 免费模型列表",
+        "url": "https://openrouter.ai/models?max_price=0"
+      },
+      {
+        "author": "OpenRouter 官方限额文档",
+        "url": "https://openrouter.ai/docs/api-reference/limits"
+      },
+      {
+        "author": "社区用户反馈（自述，非官方证明）",
+        "url": "https://www.reddit.com/r/openrouter/comments/1q4za7s/free_account_in_openrouter_works_with_claude_code/"
+      }
+    ],
+    "guide": {
+      "prerequisites": [
+        "一个普通邮箱或 Google/GitHub 账号（免绑卡）"
+      ],
+      "steps": [
+        "打开 https://openrouter.ai/models?max_price=0 查看当前可用 :free 模型 ID。",
+        "注册并登录后进入 Keys 页面创建 sk-or-v1- 开头的 API Key。",
+        "调用时务必在 model 名称末尾保留 :free 后缀，走免费池不扣余额。"
+      ],
+      "human_required_at": "仅注册登录阶段需主人授权 OAuth 或收邮箱验证码。",
+      "success_signal": "调用任意 :free 模型返回 200 且响应头/账单费用为 $0。",
+      "pitfalls": "未充值账号每日限 50 次 :free 请求（每分钟最多 20 次）；注意免费模型列表会动态上下线，Agent 应先查可用模型再调用。\n社区反馈（用户自述）：用户在 2026 年 10 月表示 openrouter/free 可在 Claude Code 免费使用，适合小型非紧急任务；同帖其他用户遇到限流。；官方文档确认 openrouter/free 提供零成本推理，适合低量体验。",
+      "human_quick_card": "【OpenRouter :free 免费池】免绑卡每日 50 次免费大模型 API 调用。\n直达：https://openrouter.ai/models?max_price=0\n步骤：注册登录 → 建 Key → 调用带 :free 后缀的模型即可。"
+    },
+    "community_feedback": {
+      "sources": [
+        "https://www.reddit.com/r/openrouter/comments/1q4za7s/free_account_in_openrouter_works_with_claude_code/"
+      ],
+      "summary": "用户在 2026 年 10 月表示 openrouter/free 可在 Claude Code 免费使用，适合小型非紧急任务；同帖其他用户遇到限流。；官方文档确认 openrouter/free 提供零成本推理，适合低量体验。",
+      "status": "有成功自述"
+    },
+    "gates": {
+      "card_required": "no",
+      "eligibility_required": "no",
+      "restricted_account": "no",
+      "payment_required": "no"
+    },
+    "title_en": "OpenRouter free models router",
+    "summary_en": "Zero-cost eligible models using an OpenAI-compatible API, with free-account request limits.",
+    "guide_en": {
+      "prerequisites": [
+        "Ordinary supported account; no top-up for the base free route."
+      ],
+      "steps": [
+        "Open OpenRouter and generate a key.",
+        "Explicitly choose openrouter/free or a model marked :free.",
+        "Test the route and check usage is zero-cost."
+      ],
+      "human_required_at": "Stop for owner-controlled login or verification; never enter payment details or bypass eligibility.",
+      "success_signal": "Request succeeds on a free model without a charge.",
+      "pitfalls": "Free pool and limits can change; do not top up or switch to paid models; do not treat the free route as production SLA.",
+      "human_quick_card": "OpenRouter free models router\nZero-cost eligible models using an OpenAI-compatible API, with free-account request limits.\nOpen OpenRouter and generate a key."
+    }
+  },
+  {
+    "id": "cerebras-api-free",
+    "title": "Cerebras Inference API 免费开发者层级",
+    "vendor": "Cerebras",
+    "category": "免费 API / 算力",
+    "value": "la",
+    "value_label": "拉",
+    "difficulty": "easy",
+    "difficulty_label": "易",
+    "status": "active",
+    "status_label": "有效",
+    "summary": "免绑卡注册即领超高吞吐推理 API 免费层级，每日开放高额免费 Token（支持 Llama 等主流开源模型），OpenAI 兼容接口，非常适合 Agent 高频批量处理文本。",
+    "claim_url": "https://cloud.cerebras.ai/",
+    "verified_at": "2026-12-25T04:35:00+08:00",
+    "updated_at": "2026-12-25T04:35:00+08:00",
+    "sources": [
+      {
+        "author": "Cerebras Cloud 控制台",
+        "url": "https://cloud.cerebras.ai/"
+      },
+      {
+        "author": "Cerebras 官方定价页",
+        "url": "https://www.cerebras.ai/pricing"
+      }
+    ],
+    "guide": {
+      "prerequisites": [
+        "一个普通邮箱或 Google/GitHub 账号（免绑卡）"
+      ],
+      "steps": [
+        "打开 https://cloud.cerebras.ai/ 完成免费注册并登录。",
+        "在控制台左侧点击「API Keys」生成新密钥。",
+        "使用 OpenAI SDK 将 base_url 指向 https://api.cerebras.ai/v1 即可免费调用。"
+      ],
+      "human_required_at": "仅在首次注册邮箱验证或风控挑战时需主人配合。",
+      "success_signal": "控制台显示 Free Tier 额度且测试请求秒级返回生成内容。",
+      "pitfalls": "免费层有每分钟与每日 Token 上限，上下文窗口相对付费层较短，适合高频短平快任务。",
+      "human_quick_card": "【Cerebras 免费高速 API】免绑卡拿超高吞吐开源模型免费 API。\n直达：https://cloud.cerebras.ai/\n步骤：注册登录控制台 → API Keys 生成密钥即可调用。"
+    },
+    "community_feedback": {
+      "sources": [],
+      "summary": "",
+      "status": "待核验"
+    },
+    "gates": {
+      "card_required": "no",
+      "eligibility_required": "no",
+      "restricted_account": "no",
+      "payment_required": "no"
+    },
+    "title_en": "Cerebras Inference free developer tier",
+    "summary_en": "High-throughput rate-limited API access for eligible free models.",
+    "guide_en": {
+      "prerequisites": [
+        "Ordinary supported account."
+      ],
+      "steps": [
+        "Open Cerebras Inference console and register.",
+        "Create a free API key and review the current limits.",
+        "Test a short non-sensitive prompt with an eligible model."
+      ],
+      "human_required_at": "Stop for owner-controlled login or verification; never enter payment details or bypass eligibility.",
+      "success_signal": "The free tier returns a response.",
+      "pitfalls": "Token and rate limits vary. Do not enable paid usage.",
+      "human_quick_card": "Cerebras Inference free developer tier\nHigh-throughput rate-limited API access for eligible free models.\nOpen Cerebras Inference console and register."
+    }
+  },
+  {
+    "id": "google-cloud-300-trial",
+    "title": "Google Cloud 新用户 $300 免费试用金（90 天）",
+    "vendor": "Google",
+    "category": "云算力 / 额度",
+    "value": "la",
+    "value_label": "拉",
+    "difficulty": "hard",
+    "difficulty_label": "难",
+    "status": "active",
+    "status_label": "有效",
+    "summary": "90 天 $300 云计算试用金，需支付方式验证，可用于符合条件的云资源；并非 $300 Gemini 或 Antigravity 免费额度。",
+    "claim_url": "https://docs.cloud.google.com/free/docs/free-cloud-features",
+    "verified_at": "2026-12-25T13:30:00+08:00",
+    "updated_at": "2026-12-25T13:30:00+08:00",
+    "sources": [
+      {
+        "author": "Google Cloud 免费计划官方文档",
+        "url": "https://docs.cloud.google.com/free/docs/free-cloud-features"
+      },
+      {
+        "author": "社区用户反馈（自述，非官方证明）",
+        "url": "https://www.reddit.com/r/AntigravityGoogle/comments/1yqq3xw/how_to_use_the_300_google_console_credit/"
+      }
+    ],
+    "guide": {
+      "prerequisites": [
+        "从未开通或试用过 Google Cloud / Maps Platform / Firebase 付费的 Google 账号",
+        "一张可验证身份的信用卡或借记卡"
+      ],
+      "steps": [
+        "主人登录 Google Cloud 免费试用入口并选择国家/地区。",
+        "填写账单信息并绑定支付卡完成小额预授权校验（不会正式扣款）。",
+        "激活后在 Billing 页面确认 $300 赠金与 90 天倒计时到账，再给 Agent 分配最小权限服务账号。"
+      ],
+      "human_required_at": "必须在「填写账单地址 + 绑定信用卡验证」步骤由主人亲自操作，Agent 严禁触碰卡号。",
+      "success_signal": "Google Cloud Console → Billing 显示「Free Trial credit: $300」且状态为 Active。",
+      "pitfalls": "试用期内限制添加独立 GPU 及部分第三方付费模型；90 天到期或额度用完会自动停服，只有手动点击 Upgrade 才会正式扣费。\n官方限制：2026-11-16 起新试用或升级账号不能用试用金支付 Gemini 平台；也不能支付 AI Studio Gemini API、Antigravity 或托管生成式 AI 合作伙伴模型。\n社区反馈（用户自述）：12 月有用户自述领取 $300 成功，却不能用于 Antigravity。官方确认近期新账号不能用该额度支付 Gemini 平台、AI Studio Gemini API 或 Antigravity。",
+      "human_quick_card": "【Google Cloud $300 试用金】90 天有效、不自动扣费，但需主人绑卡验证。\n直达：https://docs.cloud.google.com/free/docs/free-cloud-features\n步骤：用新 Google 号开通免费试用并完成绑卡校验即可到账。"
+    },
+    "community_feedback": {
+      "sources": [
+        "https://www.reddit.com/r/AntigravityGoogle/comments/1yqq3xw/how_to_use_the_300_google_console_credit/"
+      ],
+      "summary": "12 月有用户自述领取 $300 成功，却不能用于 Antigravity。官方确认近期新账号不能用该额度支付 Gemini 平台、AI Studio Gemini API 或 Antigravity。",
+      "status": "有成功自述"
+    },
+    "gates": {
+      "card_required": "yes",
+      "eligibility_required": "yes",
+      "restricted_account": "yes",
+      "payment_required": "no"
+    },
+    "title_en": "Google Cloud $300 new-customer trial: not Gemini credits",
+    "summary_en": "90-day eligible Cloud trial requires a payment method and verification; new accounts cannot apply it to Gemini Platform or Antigravity.",
+    "guide_en": {
+      "prerequisites": [
+        "First-time eligible Cloud customer.",
+        "Valid payment method and required verification."
+      ],
+      "steps": [
+        "Read official trial restrictions before signup.",
+        "If eligible, ask the owner before any card or verification step.",
+        "Only use eligible cloud services; never upgrade without approval."
+      ],
+      "human_required_at": "Stop for owner-controlled login or verification; never enter payment details or bypass eligibility.",
+      "success_signal": "Account shows the $300 trial and eligible services are available.",
+      "pitfalls": "Trial credit cannot cover Gemini API in AI Studio or Antigravity. For accounts starting or upgrading from Nov 16 2026, Gemini Platform also excluded. No automatic paid upgrade; stop at trial end.",
+      "human_quick_card": "Google Cloud $300 new-customer trial: not Gemini credits\n90-day eligible Cloud trial requires a payment method and verification; new accounts cannot apply it to Gemini Platform or Antigravity.\nRead official trial restrictions before signup."
+    }
+  },
+  {
+    "id": "azure-students-100",
+    "title": "Microsoft Azure 学生版 $100 免费云额度（免绑卡）",
+    "vendor": "Microsoft",
+    "category": "云算力 / 额度",
+    "value": "la",
+    "value_label": "拉",
+    "difficulty": "hard",
+    "difficulty_label": "难",
+    "status": "active",
+    "status_label": "有效",
+    "summary": "免绑卡直接拿 $100 Azure 额度（有效期 12 个月）+ 多项免费云服务，且到期不自动扣费；但硬性要求全日制大学教育邮箱身份认证，非学生或 Agent 单独跑过不去。",
+    "claim_url": "https://azure.microsoft.com/en-us/free/students/",
+    "verified_at": "2026-12-25T04:25:00+08:00",
+    "updated_at": "2026-12-25T04:25:00+08:00",
+    "sources": [
+      {
+        "author": "Azure for Students 官方入口",
+        "url": "https://azure.microsoft.com/en-us/free/students/"
+      },
+      {
+        "author": "Azure 学生优惠正式条款 (MS-AZR-0170P)",
+        "url": "https://azure.microsoft.com/en-us/pricing/offers/ms-azr-0170p/"
+      },
+      {
+        "author": "社区用户反馈（自述，非官方证明）",
+        "url": "https://www.reddit.com/r/AZURE/comments/1w249g2/anyone_from_an_indian_college_got_azure_for/"
+      }
+    ],
+    "guide": {
+      "prerequisites": [
+        "年满 18 岁",
+        "合资格全日制大学在读身份及有效学校邮箱（.edu 等）"
+      ],
+      "steps": [
+        "打开 https://azure.microsoft.com/en-us/free/students/ 点击「Start free」。",
+        "登录微软个人账号并输入学校教育邮箱完成学生资格验证。",
+        "验证通过后无需绑卡，直接进入 Azure Portal 查看 $100 额度。"
+      ],
+      "human_required_at": "必须由主人提供并验证本人真实大学邮箱及手机号校验。",
+      "success_signal": "Azure Portal → Education / Subscriptions 页面显示「Azure for Students」及 $100 剩余额度。",
+      "pitfalls": "每人限领一次、额度限 12 个月内使用；用完即停，不会自动扣费，次年仍为在读生可续期。\n社区反馈（用户自述）：印度高校用户反映学校域名不被接受，另一位用户回复成功获得；仅自述且未给详细验证步骤。",
+      "human_quick_card": "【Azure 学生版 $100 额度】免绑卡用 12 个月，需大学教育邮箱认证。\n直达：https://azure.microsoft.com/en-us/free/students/\n步骤：登微软账号 → 验证学校邮箱 → 直接领 $100 额度。"
+    },
+    "community_feedback": {
+      "sources": [
+        "https://www.reddit.com/r/AZURE/comments/1w249g2/anyone_from_an_indian_college_got_azure_for/"
+      ],
+      "summary": "印度高校用户反映学校域名不被接受，另一位用户回复成功获得；仅自述且未给详细验证步骤。",
+      "status": "有成功自述"
+    },
+    "gates": {
+      "card_required": "no",
+      "eligibility_required": "yes",
+      "restricted_account": "yes",
+      "payment_required": "no"
+    },
+    "title_en": "Azure for Students: $100 credit",
+    "summary_en": "No-card 12-month student offer, restricted to verified eligible students.",
+    "guide_en": {
+      "prerequisites": [
+        "Eligible full-time student, age and education verification required."
+      ],
+      "steps": [
+        "Open official Azure for Students page.",
+        "Only proceed if the owner qualifies; ask the owner to verify student status.",
+        "Check student-plan credit; avoid paid subscription."
+      ],
+      "human_required_at": "Stop for owner-controlled login or verification; never enter payment details or bypass eligibility.",
+      "success_signal": "Eligible education account shows student credit.",
+      "pitfalls": "Not a general-purpose free offer. One per eligible student, credit expires; no paid upgrade.",
+      "human_quick_card": "Azure for Students: $100 credit\nNo-card 12-month student offer, restricted to verified eligible students.\nOpen official Azure for Students page."
+    }
+  },
+  {
+    "id": "chatgpt-free-tier",
+    "title": "ChatGPT 免费版（传文件 + 生图 + 有限推理额度）",
+    "vendor": "OpenAI",
+    "category": "日常 AI 工具",
+    "value": "la",
+    "value_label": "拉",
+    "difficulty": "easy",
+    "difficulty_label": "易",
+    "status": "active",
+    "status_label": "有效",
+    "summary": "免绑卡就能在网页/App 传文件分析与生成图片，但免费档限额很紧、高峰期易降级模型，且完全不给免费 API 额度，对 Agent 自动化价值偏低。",
+    "claim_url": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
+    "verified_at": "2026-12-25T04:20:00+08:00",
+    "updated_at": "2026-12-25T04:20:00+08:00",
+    "sources": [
+      {
+        "author": "OpenAI ChatGPT Free Tier FAQ",
+        "url": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq"
+      }
+    ],
+    "guide": {
+      "prerequisites": [
+        "普通邮箱注册 OpenAI 账号"
+      ],
+      "steps": [
+        "访问 chatgpt.com 注册或登录免费账号即可使用。"
+      ],
+      "human_required_at": "登录验证与日常交互。",
+      "success_signal": "对话框出现附件上传与生图选项。",
+      "pitfalls": "无免费 API Key；各工具均有动态冷却上限，只适合个人偶尔手工用，不建议 Agent 依赖。",
+      "human_quick_card": "【ChatGPT 免费版】网页端免绑卡可传文件生图，但无 API 且限额紧。\n说明：https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq"
+    },
+    "community_feedback": {
+      "sources": [],
+      "summary": "",
+      "status": "待核验"
+    },
+    "gates": {
+      "card_required": "no",
+      "eligibility_required": "no",
+      "restricted_account": "no",
+      "payment_required": "no"
+    },
+    "title_en": "ChatGPT Free consumer plan",
+    "summary_en": "Limited consumer chat and tools; no free API quota.",
+    "guide_en": {
+      "prerequisites": [
+        "Ordinary supported OpenAI account."
+      ],
+      "steps": [
+        "Open ChatGPT and use Free.",
+        "Check which tools and limits are available.",
+        "Use the web/app for a small task without subscribing."
+      ],
+      "human_required_at": "Stop for owner-controlled login or verification; never enter payment details or bypass eligibility.",
+      "success_signal": "Free account can complete a consumer task.",
+      "pitfalls": "Tool limits are dynamic; this does not provide API credits.",
+      "human_quick_card": "ChatGPT Free consumer plan\nLimited consumer chat and tools; no free API quota.\nOpen ChatGPT and use Free."
+    }
+  },
+  {
+    "id": "claude-free-tier",
+    "title": "Claude 免费版（联网搜索 + 代码运行，5 小时限额）",
+    "vendor": "Anthropic",
+    "category": "日常 AI 工具",
+    "value": "la",
+    "value_label": "拉",
+    "difficulty": "easy",
+    "difficulty_label": "易",
+    "status": "active",
+    "status_label": "有效",
+    "summary": "网页端免费档支持联网搜索、创建文件与运行代码，质量不错但每 5 小时和每周均有严格条数上限，长上下文对话几轮就触顶，且不含 API 额度。",
+    "claim_url": "https://claude.com/pricing",
+    "verified_at": "2026-12-25T04:15:00+08:00",
+    "updated_at": "2026-12-25T04:15:00+08:00",
+    "sources": [
+      {
+        "author": "Anthropic Claude 官方定价页",
+        "url": "https://claude.com/pricing"
+      }
+    ],
+    "guide": {
+      "prerequisites": [
+        "邮箱注册 + 支持地区的手机号验证"
+      ],
+      "steps": [
+        "打开 https://claude.com/pricing 点击 Free 档注册即可在网页端使用。"
+      ],
+      "human_required_at": "首次注册需手机短信校验。",
+      "success_signal": "登录进入 Claude 对话界面且可用联网搜索。",
+      "pitfalls": "免费档不包含 Anthropic API 赠金；重度连续对话极易触发 5 小时冷却。",
+      "human_quick_card": "【Claude 免费版】支持联网和代码运行，但 5 小时限额紧且无 API。\n说明：https://claude.com/pricing"
+    },
+    "community_feedback": {
+      "sources": [],
+      "summary": "",
+      "status": "待核验"
+    },
+    "gates": {
+      "card_required": "no",
+      "eligibility_required": "no",
+      "restricted_account": "no",
+      "payment_required": "no"
+    },
+    "title_en": "Claude Free consumer plan",
+    "summary_en": "Limited web/app chat, search and other features, separate from API.",
+    "guide_en": {
+      "prerequisites": [
+        "Ordinary supported account; phone verification may be requested."
+      ],
+      "steps": [
+        "Open Claude and sign in.",
+        "Confirm free plan and test a small task.",
+        "Stop at usage limit."
+      ],
+      "human_required_at": "Stop for owner-controlled login or verification; never enter payment details or bypass eligibility.",
+      "success_signal": "Free consumer account returns a response.",
+      "pitfalls": "No free Anthropic API credits; verification and rate limits may apply.",
+      "human_quick_card": "Claude Free consumer plan\nLimited web/app chat, search and other features, separate from API.\nOpen Claude and sign in."
+    }
+  },
+  {
+    "id": "huggingface-inference-free",
+    "title": "Hugging Face Inference Providers 免费月赠推理额度",
+    "vendor": "Hugging Face",
+    "category": "免费 API / 算力",
+    "value": "la",
+    "value_label": "拉",
+    "difficulty": "hard",
+    "difficulty_label": "难",
+    "status": "expired",
+    "status_label": "无了",
+    "summary": "实测已无免费月赠推理额度！官方最新定价表明 Inference Providers 的 Free Users 赠送额度为 None，需要另购点数或升级 PRO，Agent 别再白跑一趟。",
+    "claim_url": "https://huggingface.co/docs/inference-providers/pricing",
+    "verified_at": "2026-12-25T04:10:00+08:00",
+    "updated_at": "2026-12-25T04:10:00+08:00",
+    "sources": [
+      {
+        "author": "Hugging Face 官方推理定价文档",
+        "url": "https://huggingface.co/docs/inference-providers/pricing"
+      }
+    ],
+    "guide": {
+      "prerequisites": [
+        "已失效，无需申请"
+      ],
+      "steps": [
+        "官方已明确 Free Users 月赠推理额度为 None，建议跳过并改用 Groq / Gemini / Cloudflare Workers AI。"
+      ],
+      "human_required_at": "无需操作。",
+      "success_signal": "无（已取消免费月赠）。",
+      "pitfalls": "网上很多老攻略仍写「HF 免费送推理 API」，实测已失效，别浪费时间注册。",
+      "human_quick_card": "【避坑 · 无了】Hugging Face Inference Providers 免费账号已无月赠额度，直接跳过。"
+    },
+    "community_feedback": {
+      "sources": [],
+      "summary": "",
+      "status": "待核验"
+    },
+    "gates": {
+      "card_required": "unknown",
+      "eligibility_required": "unknown",
+      "restricted_account": "unknown",
+      "payment_required": "yes"
+    },
+    "title_en": "Hugging Face Inference Providers former free grant (expired)",
+    "summary_en": "Previously advertised free monthly inference allowance is not available per the checked pricing; skip this offer.",
+    "guide_en": {
+      "prerequisites": [
+        "Expired offer; do not register to claim."
+      ],
+      "steps": [
+        "Check the official pricing page only.",
+        "Do not sign up or pay for the expired grant."
+      ],
+      "human_required_at": "No application: expired offer.",
+      "success_signal": "No claim expected.",
+      "pitfalls": "Do not mistake old tutorials for a live free allocation.",
+      "human_quick_card": "Hugging Face Inference Providers former free grant (expired)\nPreviously advertised free monthly inference allowance is not available per the checked pricing; skip this offer.\nCheck the official pricing page only."
+    }
+  },
+  {
+    "id": "deepseek-api-free-credit",
+    "title": "DeepSeek API 开放平台新号免费赠金",
+    "vendor": "DeepSeek",
+    "category": "免费 API / 算力",
+    "value": "la",
+    "value_label": "拉",
+    "difficulty": "hard",
+    "difficulty_label": "难",
+    "status": "expired",
+    "status_label": "无了",
+    "summary": "实测开放平台 API 目前按输入/输出百万 Token 计费，早期流传的新号大额白嫖赠金已不再面向普通新号普发，想零成本调用请直接跳过。",
+    "claim_url": "https://api-docs.deepseek.com/quick_start/pricing/",
+    "verified_at": "2026-12-25T04:05:00+08:00",
+    "updated_at": "2026-12-25T04:05:00+08:00",
+    "sources": [
+      {
+        "author": "DeepSeek API 官方定价文档",
+        "url": "https://api-docs.deepseek.com/quick_start/pricing/"
+      }
+    ],
+    "guide": {
+      "prerequisites": [
+        "已无普发免费 API 赠金，需充值按量计费"
+      ],
+      "steps": [
+        "如需免费调用开源 DeepSeek 系列模型，可转去 OpenRouter :free 池查看当日免费节点。"
+      ],
+      "human_required_at": "如需充值由主人决定。",
+      "success_signal": "无（非免费羊毛）。",
+      "pitfalls": "网页/App 聊天免费，但开放平台 API 为按量付费，别混淆。",
+      "human_quick_card": "【避坑 · 无了】DeepSeek 开放平台 API 为按量计费，已无普发免费赠金，直接跳过。"
+    },
+    "community_feedback": {
+      "sources": [],
+      "summary": "",
+      "status": "待核验"
+    },
+    "gates": {
+      "card_required": "unknown",
+      "eligibility_required": "unknown",
+      "restricted_account": "unknown",
+      "payment_required": "yes"
+    },
+    "title_en": "DeepSeek API former new-account credit (expired)",
+    "summary_en": "Ordinary new-account free API credit is no longer confirmed; standard API is paid.",
+    "guide_en": {
+      "prerequisites": [
+        "Expired general grant; no purchase."
+      ],
+      "steps": [
+        "Check official API pricing.",
+        "Skip paid activation or top-up."
+      ],
+      "human_required_at": "No application: expired offer.",
+      "success_signal": "No claim expected.",
+      "pitfalls": "Free website/app chat is not free API credit.",
+      "human_quick_card": "DeepSeek API former new-account credit (expired)\nOrdinary new-account free API credit is no longer confirmed; standard API is paid.\nCheck official API pricing."
+    }
+  },
+  {
+    "id": "openai-api-data-sharing",
+    "title": "OpenAI API 数据共享免费 Token（限符合资格的组织）",
+    "vendor": "OpenAI",
+    "category": "免费 API / 算力",
+    "value": "la",
+    "value_label": "拉",
+    "difficulty": "hard",
+    "difficulty_label": "难",
+    "status": "active",
+    "status_label": "有效",
+    "summary": "部分 Build 组织每日两组模型额度分别为 250K 和 2.5M Token，符合资格的 Launch/Grow 组织分别为 1M 和 10M。须有正余额并共享对应 API 流量。仅核验到计划有效，个人资格以设置页为准。官方未注明截止日期。",
+    "claim_url": "https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai",
+    "verified_at": "2026-12-25T12:12:04+08:00",
+    "updated_at": "2026-12-25T12:12:04+08:00",
+    "sources": [
+      {
+        "author": "OpenAI 官方帮助中心",
+        "url": "https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai"
+      }
+    ],
+    "guide": {
+      "prerequisites": [
+        "组织设置页显示免费 Token 资格提示（eligibility notice）",
+        "账户余额大于零，且对应项目共享 API 输入和输出"
+      ],
+      "steps": [
+        "先请本人查看组织设置中的 Data controls → Sharing。没有资格提示或无法确认资格就停止，不要充值。",
+        "确认资格后，请本人核对正余额、适用模型及项目数据是否允许共享。",
+        "说明共享范围和超额费用。只有本人明确批准后，才可为指定项目启用 API 输入和输出共享。"
+      ],
+      "human_required_at": "任何账号操作（包括登录和查看设置）、充值、接受共享协议或启用共享前，都须先获得本人对相应操作的明确批准。",
+      "success_signal": "仅当用量页显示对应流量已按免费额度计入时才确认享受优惠。资格提示本身不能证明已使用额度。",
+      "pitfalls": "仅限指定模型，不含工具调用费用。额度不是赠金，也不是 ChatGPT Plus 额度。每日 UTC 00:00（北京时间 08:00）重置。跨过限额的整个请求按标准价格收费，超额后继续使用也按价收费。",
+      "human_quick_card": "【OpenAI API】请先查看组织 Sharing 设置，没有资格提示就停止。\n需正余额并共享对应 API 输入和输出，充值、同意协议及操作账号前须本人明确批准。\n仅指定模型适用，工具费用不免，跨限请求整笔收费。"
+    },
+    "community_feedback": {
+      "sources": [],
+      "summary": "",
+      "status": "待核验"
+    },
+    "gates": {
+      "card_required": "unknown",
+      "eligibility_required": "yes",
+      "restricted_account": "yes",
+      "payment_required": "yes"
+    },
+    "title_en": "OpenAI API data-sharing complimentary tokens (eligible organizations only)",
+    "summary_en": "Eligible Build organizations may receive daily 250K/2.5M tokens, Launch/Grow 1M/10M across model groups; positive balance and data sharing required.",
+    "guide_en": {
+      "prerequisites": [
+        "Eligible organization displays the free-token notice.",
+        "Positive API balance; data sharing enabled for selected projects."
+      ],
+      "steps": [
+        "Read official data-sharing terms.",
+        "Check eligibility notice without changing settings.",
+        "Stop unless owner approves sharing and billing implications."
+      ],
+      "human_required_at": "Stop for owner-controlled login or verification; never enter payment details or bypass eligibility.",
+      "success_signal": "Provider displays the applicable daily free usage for that organization.",
+      "pitfalls": "Not ChatGPT Plus or cash; overage and tools can incur charges. Never disclose data or enable sharing without owner approval.",
+      "human_quick_card": "OpenAI API data-sharing complimentary tokens (eligible organizations only)\nEligible Build organizations may receive daily 250K/2.5M tokens, Launch/Grow 1M/10M across model groups; positive balance and data sharing required.\nRead official data-sharing terms."
+    }
+  },
+  {
+    "id": "firecrawl-free",
+    "title": "Firecrawl 免费联网抓取：每月 1,000 credits",
+    "vendor": "Firecrawl",
+    "category": "联网 / Agent",
+    "value": "hang",
+    "value_label": "夯",
+    "difficulty": "easy",
+    "difficulty_label": "易",
+    "status": "active",
+    "status_label": "有效",
+    "summary": "零费用免绑卡，给 Agent 搜索及网页转 Markdown；基础额度约 500 次搜索或 1,000 页抓取。",
+    "claim_url": "https://www.firecrawl.dev/pricing",
+    "verified_at": "2026-12-25T13:35:00+08:00",
+    "updated_at": "2026-12-25T13:35:00+08:00",
+    "sources": [
+      {
+        "author": "官方价格",
+        "url": "https://www.firecrawl.dev/pricing"
+      },
+      {
+        "author": "社区用户反馈（自述，非官方证明）",
+        "url": "https://www.g2.com/products/firecrawl/reviews"
+      },
+      {
+        "author": "社区用户反馈（自述，非官方证明）",
+        "url": "https://sandsignal.com/en/tools/firecrawl/"
+      }
+    ],
+    "guide": {
+      "prerequisites": [
+        "普通账户，无需支付方式；实际地区可用性以注册页面为准"
+      ],
+      "steps": [
+        "进入官方价格页选 Free 并注册",
+        "确认账户显示 1,000 月度 credits",
+        "生成 API Key，安全保存在自己的 Agent 环境，先测试一个公开 URL"
+      ],
+      "human_required_at": "账号登录或验证需主人介入；付费或绑卡即停止。",
+      "success_signal": "免费余额可见，基础抓取返回正文。",
+      "pitfalls": "额度按月刷新，复杂抓取与浏览器交互消耗更高，2 并发；不要启用按量付费、充值或付费套餐。官方未注明计划终止日期。\n社区反馈（用户自述）：2026-12-12 的 G2 验证用户自述免费计划几乎耗尽月额度，并成功接入 Claude MCP；另有独立作者使用 Claude Code / Codex。说明服务能用，但额度真实有限。",
+      "human_quick_card": "Firecrawl 免费联网抓取：每月 1,000 credits\n入口：https://www.firecrawl.dev/pricing\n进入官方价格页选 Free 并注册；生成 API Key，安全保存在自己的 Agent 环境，先测试一个公开 URL"
+    },
+    "community_feedback": {
+      "sources": [
+        "https://www.g2.com/products/firecrawl/reviews",
+        "https://sandsignal.com/en/tools/firecrawl/"
+      ],
+      "summary": "2026-12-12 的 G2 验证用户自述免费计划几乎耗尽月额度，并成功接入 Claude MCP；另有独立作者使用 Claude Code / Codex。说明服务能用，但额度真实有限。",
+      "status": "有成功自述"
+    },
+    "gates": {
+      "card_required": "no",
+      "eligibility_required": "no",
+      "restricted_account": "no",
+      "payment_required": "no"
+    },
+    "title_en": "Firecrawl Free: 1,000 credits/month",
+    "summary_en": "No card; roughly 500 basic searches or 1,000 pages scraped per month, depending on endpoint.",
+    "guide_en": {
+      "prerequisites": [
+        "Ordinary account in supported region."
+      ],
+      "steps": [
+        "Open official Firecrawl pricing and select Free.",
+        "Confirm the monthly credit allowance and generate a scoped key.",
+        "Test a permitted public URL."
+      ],
+      "human_required_at": "Stop for owner-controlled login or verification; never enter payment details or bypass eligibility.",
+      "success_signal": "Free account returns page content and shows remaining credits.",
+      "pitfalls": "Two concurrent requests; complex actions may use more credits. Do not enable pay-as-you-go or recharge.",
+      "human_quick_card": "Firecrawl Free: 1,000 credits/month\nNo card; roughly 500 basic searches or 1,000 pages scraped per month, depending on endpoint.\nOpen official Firecrawl pricing and select Free."
+    }
+  },
+  {
+    "id": "opencode-deepseek-flash-free",
+    "title": "OpenCode 免费 DeepSeek V4.1 Flash 1214",
+    "vendor": "OpenCode",
+    "category": "编程 / Agent",
+    "value": "hang",
+    "value_label": "夯",
+    "difficulty": "easy",
+    "difficulty_label": "易",
+    "status": "active",
+    "status_label": "有效",
+    "summary": "可在 OpenCode 编程 Agent 里选 免费版 DeepSeek V4.1 Flash 1214，官方列出的输入与输出价格均为免费，限时供应。",
+    "claim_url": "https://opencode.ai/",
+    "verified_at": "2026-12-25T13:35:00+08:00",
+    "updated_at": "2026-12-25T13:35:00+08:00",
+    "sources": [
+      {
+        "author": "官方模型与免费定价",
+        "url": "https://opencode.ai/docs/console/models"
+      },
+      {
+        "author": "社区用户反馈（自述，非官方证明）",
+        "url": "https://www.reddit.com/r/opencode/comments/1yrl69v/anyone_else_seeing_crazy_speed_on_deepseek_v41/"
+      },
+      {
+        "author": "社区用户反馈（自述，非官方证明）",
+        "url": "https://sharkly.ai/blog/best-free-opencode-model-for-coding/"
+      },
+      {
+        "author": "社区用户反馈（自述，非官方证明）",
+        "url": "https://www.reddit.com/r/opencode/comments/1ysle7x/literally_the_first_message_of_the_day_what_is/"
+      }
+    ],
+    "guide": {
+      "prerequisites": [
+        "安装 OpenCode，按官方可用地区与免费型号规则使用；不添加付费额度"
+      ],
+      "steps": [
+        "打开 OpenCode",
+        "运行 /models 找到 DeepSeek V4.1 Flash 1214 Free",
+        "用空白或测试项目发一条编码任务，确认型号为 free"
+      ],
+      "human_required_at": "登录、验证需要主人时停止；不要绑定付款方式。",
+      "success_signal": "免费模型完成任务且未发生付费请求。",
+      "pitfalls": "官方未公布截止日期及确切每日额度，可能随时限流或下架；免费 chat 模型需经 OpenCode 使用。不要错选同名 Fast/Ultra Fast 付费版。\n社区反馈（用户自述）：12 月 23 日用户反馈免费 DeepSeek 实际使用速度提升；独立作者 12 月 16 日完成两个测试任务；另有 12 月 24 日用户报告首次请求就遇限额。",
+      "human_quick_card": "OpenCode 免费 DeepSeek V4.1 Flash 1214\n入口：https://opencode.ai/\n打开 OpenCode；用空白或测试项目发一条编码任务，确认型号为 free"
+    },
+    "community_feedback": {
+      "sources": [
+        "https://www.reddit.com/r/opencode/comments/1yrl69v/anyone_else_seeing_crazy_speed_on_deepseek_v41/",
+        "https://sharkly.ai/blog/best-free-opencode-model-for-coding/",
+        "https://www.reddit.com/r/opencode/comments/1ysle7x/literally_the_first_message_of_the_day_what_is/"
+      ],
+      "summary": "12 月 23 日用户反馈免费 DeepSeek 实际使用速度提升；独立作者 12 月 16 日完成两个测试任务；另有 12 月 24 日用户报告首次请求就遇限额。",
+      "status": "有成功自述"
+    },
+    "gates": {
+      "card_required": "no",
+      "eligibility_required": "no",
+      "restricted_account": "no",
+      "payment_required": "no"
+    },
+    "title_en": "OpenCode: DeepSeek V4.1 Flash 1214 Free",
+    "summary_en": "Limited-time no-cost text model inside OpenCode, real user-reported usage.",
+    "guide_en": {
+      "prerequisites": [
+        "OpenCode installed and supported region; select exact Free model."
+      ],
+      "steps": [
+        "Open OpenCode and choose /models.",
+        "Select DeepSeek V4.1 Flash 1214 Free.",
+        "Test in a throwaway project."
+      ],
+      "human_required_at": "Stop for owner-controlled login or verification; never enter payment details or bypass eligibility.",
+      "success_signal": "Free model completes the task with no payment.",
+      "pitfalls": "No specific end time or daily cap announced. Rate limits may be tight; Fast/Ultra Fast are paid.",
+      "human_quick_card": "OpenCode: DeepSeek V4.1 Flash 1214 Free\nLimited-time no-cost text model inside OpenCode, real user-reported usage.\nOpen OpenCode and choose /models."
+    }
+  },
+  {
+    "id": "kilo-auto-free",
+    "title": "Kilo Code Auto Free 免费编程模型",
+    "vendor": "Kilo",
+    "category": "编程 / Agent",
+    "value": "hang",
+    "value_label": "夯",
+    "difficulty": "easy",
+    "difficulty_label": "易",
+    "status": "active",
+    "status_label": "有效",
+    "summary": "Kilo 提供 Auto Free 自选免费模型路由，支持 IDE、CLI 里的编码工作以及部分后台任务。",
+    "claim_url": "https://kilo.ai/landing/free-models",
+    "verified_at": "2026-12-25T13:35:00+08:00",
+    "updated_at": "2026-12-25T13:35:00+08:00",
+    "sources": [
+      {
+        "author": "免费使用官方文档",
+        "url": "https://kilo.ai/docs/getting-started/using-kilo-for-free"
+      },
+      {
+        "author": "免费模型入口",
+        "url": "https://kilo.ai/landing/free-models"
+      },
+      {
+        "author": "社区用户反馈（自述，非官方证明）",
+        "url": "https://www.aiblogly.com/how-to-use-kilo-code-free-models"
+      },
+      {
+        "author": "社区用户反馈（自述，非官方证明）",
+        "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xbmsgf/35b_moe_running_at_205_toks_on_an_iphone_without/"
+      }
+    ],
+    "guide": {
+      "prerequisites": [
+        "安装 Kilo IDE 插件或 CLI，保持免费配置"
+      ],
+      "steps": [
+        "打开 Kilo，使用普通账号",
+        "在模型选择器输入 free 选择 Auto Free 或其他明确标注免费模型",
+        "将后台摘要、标题任务也设为免费模型并检查费用统计为 0"
+      ],
+      "human_required_at": "需要登录时由主人确认；遇到付费或隐私不适用则停止。",
+      "success_signal": "小型编码任务完成，费用仍为 $0。",
+      "pitfalls": "免费模型轮换、上游限流，额度数与截止未公开；Auto Free 可能记录提示与输出用于改进，禁止提交个人或机密数据。付费后台模型也会耗额度。\n社区反馈（用户自述）：12 月独立作者测试两次，费用统计为 $0；另有用户自述用过 Kilo 免费模型但认为效果不够稳定。",
+      "human_quick_card": "Kilo Code Auto Free 免费编程模型\n入口：https://kilo.ai/landing/free-models\n打开 Kilo，使用普通账号；将后台摘要、标题任务也设为免费模型并检查费用统计为 0"
+    },
+    "community_feedback": {
+      "sources": [
+        "https://www.aiblogly.com/how-to-use-kilo-code-free-models",
+        "https://www.reddit.com/r/LocalLLaMA/comments/1xbmsgf/35b_moe_running_at_205_toks_on_an_iphone_without/"
+      ],
+      "summary": "12 月独立作者测试两次，费用统计为 $0；另有用户自述用过 Kilo 免费模型但认为效果不够稳定。",
+      "status": "有成功自述"
+    },
+    "gates": {
+      "card_required": "no",
+      "eligibility_required": "no",
+      "restricted_account": "no",
+      "payment_required": "no"
+    },
+    "title_en": "Kilo Code Auto Free coding models",
+    "summary_en": "Free coding model routing for CLI/IDE; free background models must also be selected.",
+    "guide_en": {
+      "prerequisites": [
+        "Kilo installed; ordinary account if required."
+      ],
+      "steps": [
+        "Open Kilo and filter models by free.",
+        "Choose Auto Free or another model labeled free.",
+        "Set background tasks to free models and confirm actual cost is zero."
+      ],
+      "human_required_at": "Stop for owner-controlled login or verification; never enter payment details or bypass eligibility.",
+      "success_signal": "Test coding task finishes and usage costs $0.",
+      "pitfalls": "Model rotation and rate limits apply; Auto Free may retain prompts for improvement. Avoid confidential inputs and paid background tasks.",
+      "human_quick_card": "Kilo Code Auto Free coding models\nFree coding model routing for CLI/IDE; free background models must also be selected.\nOpen Kilo and filter models by free."
+    }
+  },
+  {
+    "id": "exa-starter-free",
+    "title": "Exa Starter 免费搜索：每月 $10 额度",
+    "vendor": "Exa",
+    "category": "联网 / Agent",
+    "value": "hang",
+    "value_label": "夯",
+    "difficulty": "hard",
+    "difficulty_label": "难",
+    "status": "active",
+    "status_label": "有效",
+    "summary": "免费搜索及内容 API。首个团队每月 $10 额度，完成引导可另获一次性 $10；不能提现。",
+    "claim_url": "https://dashboard.exa.ai/",
+    "verified_at": "2026-12-25T13:35:00+08:00",
+    "updated_at": "2026-12-25T13:35:00+08:00",
+    "sources": [
+      {
+        "author": "官方额度及计费",
+        "url": "https://exa.ai/docs/admin/billing"
+      },
+      {
+        "author": "社区用户反馈（自述，非官方证明）",
+        "url": "https://www.g2.com/products/exa/reviews?source=search"
+      },
+      {
+        "author": "社区用户反馈（自述，非官方证明）",
+        "url": "https://sandsignal.com/en/tools/exa/"
+      }
+    ],
+    "guide": {
+      "prerequisites": [
+        "注册普通账户；每名用户仅首个团队获赠；免费 Starter 不绑定卡"
+      ],
+      "steps": [
+        "打开 Exa 控制台注册，确认当前团队为 Starter",
+        "完成官方 onboarding，核对实际赠金",
+        "创建限额 API Key，测试一次公开搜索"
+      ],
+      "human_required_at": "登录及验证需主人介入；付费、绑卡或充值即停止。",
+      "success_signal": "控制台有免费余额，搜索成功且未发生实际支付。",
+      "pitfalls": "每月额度在月初重置且不累积；额外引导赠金不保证所有账户有。余额用尽返回 402；别开启自动充值。官方未注明活动终止日期。\n社区反馈（用户自述）：独立用户自述使用免费查询额度给 Agent 查询；另一作者在 Claude / Codex 中成功使用。此证据证明免费使用，并不证明每人都领到 $20。",
+      "human_quick_card": "Exa Starter 免费搜索：每月 $10 额度\n入口：https://dashboard.exa.ai/\n打开 Exa 控制台注册，确认当前团队为 Starter；创建限额 API Key，测试一次公开搜索"
+    },
+    "community_feedback": {
+      "sources": [
+        "https://www.g2.com/products/exa/reviews?source=search",
+        "https://sandsignal.com/en/tools/exa/"
+      ],
+      "summary": "独立用户自述使用免费查询额度给 Agent 查询；另一作者在 Claude / Codex 中成功使用。此证据证明免费使用，并不证明每人都领到 $20。",
+      "status": "有成功自述"
+    },
+    "gates": {
+      "card_required": "no",
+      "eligibility_required": "no",
+      "restricted_account": "yes",
+      "payment_required": "no"
+    },
+    "title_en": "Exa Starter: $10 monthly search credits",
+    "summary_en": "First eligible team receives monthly $10; onboarding may add one-time $10. Free search usage reported, not proof everyone receives the bonus.",
+    "guide_en": {
+      "prerequisites": [
+        "Ordinary account; offer restricted to the first team."
+      ],
+      "steps": [
+        "Open Exa and verify it is the user's first Starter team.",
+        "Complete official onboarding only if eligible.",
+        "Create a scoped API key and test public search without paying."
+      ],
+      "human_required_at": "Stop for owner-controlled login or verification; never enter payment details or bypass eligibility.",
+      "success_signal": "Starter balance appears and a search succeeds at zero monetary cost.",
+      "pitfalls": "Monthly grant resets and doesn't roll over; stop at 402; never enable auto-recharge. No cash withdrawal.",
+      "human_quick_card": "Exa Starter: $10 monthly search credits\nFirst eligible team receives monthly $10; onboarding may add one-time $10. Free search usage reported, not proof everyone receives the bonus.\nOpen Exa and verify it is the user's first Starter team."
+    }
+  },
+  {
+    "id": "tavily-free",
+    "title": "Tavily 官方免费搜索 API：每月 1,000 credits",
+    "vendor": "Tavily",
+    "category": "联网 / Agent",
+    "value": "la",
+    "value_label": "拉",
+    "difficulty": "easy",
+    "difficulty_label": "易",
+    "status": "active",
+    "status_label": "有效",
+    "summary": "每月 1,000 免费 API credits，免绑卡；适合给 Agent 增加公开网页搜索与提取。",
+    "claim_url": "https://app.tavily.com/",
+    "verified_at": "2026-12-25T13:35:00+08:00",
+    "updated_at": "2026-12-25T13:35:00+08:00",
+    "sources": [
+      {
+        "author": "官方快速入门与免卡额度",
+        "url": "https://docs.tavily.com/sdk/python/quick-start"
+      },
+      {
+        "author": "社区用户反馈（自述，非官方证明）",
+        "url": "https://drydock.si/guides/is-tavily-api-free"
+      },
+      {
+        "author": "社区用户反馈（自述，非官方证明）",
+        "url": "https://sandsignal.com/en/tools/tavily/"
+      }
+    ],
+    "guide": {
+      "prerequisites": [
+        "普通账号，无卡；按实际地区可用性"
+      ],
+      "steps": [
+        "打开 Tavily 控制台注册",
+        "确认每月免费额度并创建 API Key",
+        "用公开搜索示例验证额度变化，不启用收费"
+      ],
+      "human_required_at": "登录验证或迈入付费页面需要主人；付费时停止。",
+      "success_signal": "返回搜索结果且账户免费额度可见。",
+      "pitfalls": "不同搜索/抓取耗费不同，免费 Key 与无需 Key 的查询权益不等价；不要充值或开启超额付费，截止官方未注明。\n社区反馈（用户自述）：独立作者测试无需 Key 的 Search/Extract 成功，Crawl 返回 404；另一作者自述 Codex 中查询成功。尚未有明确证据证明具体 1000 credits 免费档的领取，保守评级。",
+      "human_quick_card": "Tavily 官方免费搜索 API：每月 1,000 credits\n入口：https://app.tavily.com/\n打开 Tavily 控制台注册；用公开搜索示例验证额度变化，不启用收费"
+    },
+    "community_feedback": {
+      "sources": [
+        "https://drydock.si/guides/is-tavily-api-free",
+        "https://sandsignal.com/en/tools/tavily/"
+      ],
+      "summary": "独立作者测试无需 Key 的 Search/Extract 成功，Crawl 返回 404；另一作者自述 Codex 中查询成功。尚未有明确证据证明具体 1000 credits 免费档的领取，保守评级。",
+      "status": "用户使用自述，具体额度待核验"
+    },
+    "gates": {
+      "card_required": "no",
+      "eligibility_required": "no",
+      "restricted_account": "no",
+      "payment_required": "no"
+    },
+    "title_en": "Tavily free search API: 1,000 credits/month",
+    "summary_en": "No card; free monthly search/extraction credits. Exact grant has not been confirmed by a traceable recipient in our current sources.",
+    "guide_en": {
+      "prerequisites": [
+        "Ordinary supported account."
+      ],
+      "steps": [
+        "Open Tavily dashboard and sign up for free.",
+        "Verify available 1,000 credits and create a key.",
+        "Test a public search; do not add billing."
+      ],
+      "human_required_at": "Stop for owner-controlled login or verification; never enter payment details or bypass eligibility.",
+      "success_signal": "Free account returns search results and shows credits.",
+      "pitfalls": "Different operations cost different credits. Keyless use is not proof of the monthly grant.",
+      "human_quick_card": "Tavily free search API: 1,000 credits/month\nNo card; free monthly search/extraction credits. Exact grant has not been confirmed by a traceable recipient in our current sources.\nOpen Tavily dashboard and sign up for free."
+    }
+  },
+  {
+    "id": "nvidia-nim-dev-free",
+    "title": "NVIDIA NIM 开发者免费试用 API",
+    "vendor": "NVIDIA",
+    "category": "免费 API / 算力",
+    "value": "hang",
+    "value_label": "夯",
+    "difficulty": "hard",
+    "difficulty_label": "难",
+    "status": "active",
+    "status_label": "有效",
+    "summary": "NVIDIA 模型目录可提供开发和原型试用，模型及配额随时变化；不是生产商用免费托管。",
+    "claim_url": "https://build.nvidia.com/explore/discover?modal=api-key",
+    "verified_at": "2026-12-25T13:35:00+08:00",
+    "updated_at": "2026-12-25T13:35:00+08:00",
+    "sources": [
+      {
+        "author": "官方 NIM FAQ",
+        "url": "https://docs.api.nvidia.com/nim/docs/product"
+      },
+      {
+        "author": "社区用户反馈（自述，非官方证明）",
+        "url": "https://forums.developer.nvidia.com/t/api-rate-limit-increase-for-nvidia-nim/366043"
+      },
+      {
+        "author": "社区用户反馈（自述，非官方证明）",
+        "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xbmsgf/35b_moe_running_at_205_toks_on_an_iphone_without/"
+      }
+    ],
+    "guide": {
+      "prerequisites": [
+        "加入 NVIDIA Developer Program；地区及账户资格需实际判断，绑卡要求未明确"
+      ],
+      "steps": [
+        "打开 NVIDIA 模型目录",
+        "选择普通开发者试用，检查 API Key 和免费说明",
+        "仅用非敏感的测试提示验证调用"
+      ],
+      "human_required_at": "注册、条款确认与可能的验证需要用户处理；如需付款则停止。",
+      "success_signal": "可调用试用模型并得到成功返回。",
+      "pitfalls": "官方未明示具体统一额度及结束时间；只用于开发测试，可能有速率限制与数据记录，不提交机密或个人数据。\n社区反馈（用户自述）：开发者论坛用户自述在 LiteLLM / Claude Code 使用多个 NIM 模型并遇速率限制；10 月用户反馈 Flash 型号可用。未验证每个新账号都能领。",
+      "human_quick_card": "NVIDIA NIM 开发者免费试用 API\n入口：https://build.nvidia.com/explore/discover?modal=api-key\n打开 NVIDIA 模型目录；仅用非敏感的测试提示验证调用"
+    },
+    "community_feedback": {
+      "sources": [
+        "https://forums.developer.nvidia.com/t/api-rate-limit-increase-for-nvidia-nim/366043",
+        "https://www.reddit.com/r/LocalLLaMA/comments/1xbmsgf/35b_moe_running_at_205_toks_on_an_iphone_without/"
+      ],
+      "summary": "开发者论坛用户自述在 LiteLLM / Claude Code 使用多个 NIM 模型并遇速率限制；10 月用户反馈 Flash 型号可用。未验证每个新账号都能领。",
+      "status": "有成功自述"
+    },
+    "gates": {
+      "card_required": "unknown",
+      "eligibility_required": "unknown",
+      "restricted_account": "unknown",
+      "payment_required": "no"
+    },
+    "title_en": "NVIDIA NIM developer API trial",
+    "summary_en": "Free prototype/developer access, not a production hosting plan; exact quota and card requirement not confirmed.",
+    "guide_en": {
+      "prerequisites": [
+        "NVIDIA Developer Program; account and region eligibility uncertain."
+      ],
+      "steps": [
+        "Open NVIDIA's model catalogue.",
+        "Check trial terms and eligibility; stop if payment is required.",
+        "Use a non-sensitive test prompt only."
+      ],
+      "human_required_at": "Stop for owner-controlled login or verification; never enter payment details or bypass eligibility.",
+      "success_signal": "A trial model returns a successful response without billing.",
+      "pitfalls": "No uniform advertised quota or deadline; trial-only, rate limits and data logging may apply.",
+      "human_quick_card": "NVIDIA NIM developer API trial\nFree prototype/developer access, not a production hosting plan; exact quota and card requirement not confirmed.\nOpen NVIDIA's model catalogue."
+    }
+  },
+  {
+    "id": "google-antigravity-individual-free",
+    "title": "Google Antigravity 个人免费档",
+    "vendor": "Google",
+    "category": "编程 / Agent",
+    "value": "la",
+    "value_label": "拉",
+    "difficulty": "easy",
+    "difficulty_label": "易",
+    "status": "active",
+    "status_label": "有效",
+    "summary": "官方有 $0 个人档，适合体验编程 Agent，免费配额有限，不等于谷歌云 $300 额度。",
+    "claim_url": "https://antigravity.google/pricing/",
+    "verified_at": "2026-12-25T13:35:00+08:00",
+    "updated_at": "2026-12-25T13:35:00+08:00",
+    "sources": [
+      {
+        "author": "官方套餐与入口",
+        "url": "https://antigravity.google/pricing/"
+      },
+      {
+        "author": "社区用户反馈（自述，非官方证明）",
+        "url": "https://www.reddit.com/r/google_antigravity/comments/1yp8r45/even_with_0_skillsmcps_on_antigravity_and_all/"
+      }
+    ],
+    "guide": {
+      "prerequisites": [
+        "普通个人 Google 账户，须符合服务地区要求，无需订阅计划"
+      ],
+      "steps": [
+        "进入官方页面选个人 $0 档",
+        "按设备打开网页或安装客户端",
+        "检查免费计划并测试一个小任务"
+      ],
+      "human_required_at": "需要谷歌登录授权/验证时暂停。",
+      "success_signal": "免费档下可以完成一次任务，未选收费 API Key。",
+      "pitfalls": "每周配额有限，具体数字及计划截止官方未注明；不要绑定付费 Key 或把 Google Cloud 的 $300 当作可用 Antigravity 额度。\n社区反馈（用户自述）：2026-12-20 用户自述在关闭额外工具的情况下同一提示消耗周额度 24%，说明服务可用但不适合重负载。",
+      "human_quick_card": "Google Antigravity 个人免费档\n入口：https://antigravity.google/pricing/\n进入官方页面选个人 $0 档；检查免费计划并测试一个小任务"
+    },
+    "community_feedback": {
+      "sources": [
+        "https://www.reddit.com/r/google_antigravity/comments/1yp8r45/even_with_0_skillsmcps_on_antigravity_and_all/"
+      ],
+      "summary": "2026-12-20 用户自述在关闭额外工具的情况下同一提示消耗周额度 24%，说明服务可用但不适合重负载。",
+      "status": "有成功自述"
+    },
+    "gates": {
+      "card_required": "no",
+      "eligibility_required": "no",
+      "restricted_account": "no",
+      "payment_required": "no"
+    },
+    "title_en": "Google Antigravity $0 individual plan",
+    "summary_en": "Free individual coding-agent plan with limited quota, separate from Google Cloud's trial.",
+    "guide_en": {
+      "prerequisites": [
+        "Ordinary supported personal Google account."
+      ],
+      "steps": [
+        "Open official Antigravity pricing and select Individual $0.",
+        "Sign in and confirm free plan.",
+        "Test a small task; do not connect paid keys."
+      ],
+      "human_required_at": "Stop for owner-controlled login or verification; never enter payment details or bypass eligibility.",
+      "success_signal": "Free plan completes a task.",
+      "pitfalls": "Usage caps can be tight. No exact quota or end date guaranteed. Do not spend Google Cloud trial on Antigravity.",
+      "human_quick_card": "Google Antigravity $0 individual plan\nFree individual coding-agent plan with limited quota, separate from Google Cloud's trial.\nOpen official Antigravity pricing and select Individual $0."
+    }
+  },
+  {
+    "id": "cohere-trial-key",
+    "title": "Cohere 免费 Trial Key：每月 1,000 次 API 请求",
+    "vendor": "Cohere",
+    "category": "免费 API / 算力",
+    "value": "la",
+    "value_label": "拉",
+    "difficulty": "hard",
+    "difficulty_label": "难",
+    "status": "active",
+    "status_label": "有效",
+    "summary": "有限免费试用 Key，适合原型、文本模型试验；不要当作生产免费额度。",
+    "claim_url": "https://dashboard.cohere.com/",
+    "verified_at": "2026-12-25T13:35:00+08:00",
+    "updated_at": "2026-12-25T13:35:00+08:00",
+    "sources": [
+      {
+        "author": "官方试用额度和限流",
+        "url": "https://docs.cohere.com/docs/rate-limits"
+      },
+      {
+        "author": "社区用户反馈（自述，非官方证明）",
+        "url": "https://www.reddit.com/r/LLMDevs/comments/1ygpqgo/checked_7_free_llm_api_tiers_against_the_lists_0/"
+      }
+    ],
+    "guide": {
+      "prerequisites": [
+        "普通账户且符合资格，支付方式要求未查到明确官方说明"
+      ],
+      "steps": [
+        "登录 Cohere 官方控制台",
+        "选择 Trial Key 而非 Production Key",
+        "以非敏感示例调用并确认试用状态"
+      ],
+      "human_required_at": "需要登录或条款验证时请主人；需付费则停止。",
+      "success_signal": "试用 Key 能返回模型结果，未切至付费生产。",
+      "pitfalls": "试用限额按月，部分模型与端点还另有限速；官方未注明终止日。生产 key 收费，勿误选。\n社区反馈（用户自述）：12 月用户自述免费 Key 用完；可证实试过，但无法证明每个账号目前都能领取。",
+      "human_quick_card": "Cohere 免费 Trial Key：每月 1,000 次 API 请求\n入口：https://dashboard.cohere.com/\n登录 Cohere 官方控制台；以非敏感示例调用并确认试用状态"
+    },
+    "community_feedback": {
+      "sources": [
+        "https://www.reddit.com/r/LLMDevs/comments/1ygpqgo/checked_7_free_llm_api_tiers_against_the_lists_0/"
+      ],
+      "summary": "12 月用户自述免费 Key 用完；可证实试过，但无法证明每个账号目前都能领取。",
+      "status": "有成功自述"
+    },
+    "gates": {
+      "card_required": "unknown",
+      "eligibility_required": "unknown",
+      "restricted_account": "unknown",
+      "payment_required": "no"
+    },
+    "title_en": "Cohere trial API key: 1,000 requests/month",
+    "summary_en": "Free limited key for development; current payment/eligibility requirements are not fully confirmed.",
+    "guide_en": {
+      "prerequisites": [
+        "Eligible Cohere account; payment requirement uncertain."
+      ],
+      "steps": [
+        "Open Cohere dashboard.",
+        "Select Trial Key, not Production.",
+        "Test a non-sensitive request."
+      ],
+      "human_required_at": "Stop for owner-controlled login or verification; never enter payment details or bypass eligibility.",
+      "success_signal": "Trial key returns a result with no charge.",
+      "pitfalls": "Monthly trial limit and model-specific rate caps; never select paid production key.",
+      "human_quick_card": "Cohere trial API key: 1,000 requests/month\nFree limited key for development; current payment/eligibility requirements are not fully confirmed.\nOpen Cohere dashboard."
+    }
+  },
+  {
+    "id": "jina-reader-free",
+    "title": "Jina Reader：免费网页转 Agent 可读文本",
+    "vendor": "Jina AI",
+    "category": "联网 / Agent",
+    "value": "hang",
+    "value_label": "夯",
+    "difficulty": "easy",
+    "difficulty_label": "易",
+    "status": "active",
+    "status_label": "有效",
+    "summary": "基础 Reader 无需账号和 Key 即可尝试，将公开网页转成适合模型读取的格式；可选 Key 提高限速。",
+    "claim_url": "https://jina.ai/en-US/reader/",
+    "verified_at": "2026-12-25T13:35:00+08:00",
+    "updated_at": "2026-12-25T13:35:00+08:00",
+    "sources": [
+      {
+        "author": "官方 Reader 文档",
+        "url": "https://jina.ai/en-US/reader/"
+      },
+      {
+        "author": "官方 API Key",
+        "url": "https://jina.ai/api-key"
+      },
+      {
+        "author": "社区用户反馈（自述，非官方证明）",
+        "url": "https://sandsignal.com/en/tools/jina-reader/"
+      }
+    ],
+    "guide": {
+      "prerequisites": [
+        "仅访问授权公开网页；基础接口无需账户，不使用付费或充值"
+      ],
+      "steps": [
+        "打开官方 Reader 文档",
+        "对允许抓取的公开 URL 加 r.jina.ai 前缀",
+        "确认返回可读内容；如限速则暂停，不批量绕过限制"
+      ],
+      "human_required_at": "基础方式通常无需主人；如果额外 Key 需要账户授权，暂停请主人。",
+      "success_signal": "返回网页正文或 Markdown。",
+      "pitfalls": "限速、不同站点访问限制与页面结构影响效果；付费/赠送 token 是其他权益，免费 token 可能限非商用；官方未注明基础服务终止日。\n社区反馈（用户自述）：独立作者在 Claude / Codex 研究工具中使用并报告多页面抓取成功，也指出部分网页失败与速度慢。此处仅评基础 Reader。",
+      "human_quick_card": "Jina Reader：免费网页转 Agent 可读文本\n入口：https://jina.ai/en-US/reader/\n打开官方 Reader 文档；确认返回可读内容；如限速则暂停，不批量绕过限制"
+    },
+    "community_feedback": {
+      "sources": [
+        "https://sandsignal.com/en/tools/jina-reader/"
+      ],
+      "summary": "独立作者在 Claude / Codex 研究工具中使用并报告多页面抓取成功，也指出部分网页失败与速度慢。此处仅评基础 Reader。",
+      "status": "有成功自述"
+    },
+    "gates": {
+      "card_required": "no",
+      "eligibility_required": "no",
+      "restricted_account": "no",
+      "payment_required": "no"
+    },
+    "title_en": "Jina Reader: public URL to agent-readable text",
+    "summary_en": "Base Reader converts permitted public webpages to readable text; no account/key required for basic access.",
+    "guide_en": {
+      "prerequisites": [
+        "An authorized public webpage; do not attempt restricted or private content."
+      ],
+      "steps": [
+        "Read Jina Reader official documentation.",
+        "Request the permitted public URL using the Reader endpoint.",
+        "Check the readable result; stop at rate limits."
+      ],
+      "human_required_at": "Stop for owner-controlled login or verification; never enter payment details or bypass eligibility.",
+      "success_signal": "Reader returns page text/Markdown.",
+      "pitfalls": "Not all pages work; rate limits and occasional failures. Optional key/credits have separate terms; do not infer commercial license for gifted tokens.",
+      "human_quick_card": "Jina Reader: public URL to agent-readable text\nBase Reader converts permitted public webpages to readable text; no account/key required for basic access.\nRead Jina Reader official documentation."
+    }
+  },
+  {
+    "id": "elevenlabs-free-tts",
+    "title": "ElevenLabs 免费语音生成：每月 10,000 credits",
+    "vendor": "ElevenLabs",
+    "category": "语音 / 创作",
+    "value": "la",
+    "value_label": "拉",
+    "difficulty": "easy",
+    "difficulty_label": "易",
+    "status": "active",
+    "status_label": "有效",
+    "summary": "免费计划每月 10k credits，可试语音生成等功能；并不等于商用授权。",
+    "claim_url": "https://elevenlabs.io/pricing",
+    "verified_at": "2026-12-25T13:35:00+08:00",
+    "updated_at": "2026-12-25T13:35:00+08:00",
+    "sources": [
+      {
+        "author": "官方 Free 套餐",
+        "url": "https://elevenlabs.io/pricing"
+      },
+      {
+        "author": "社区用户反馈（自述，非官方证明）",
+        "url": "https://www.reddit.com/r/NewTubers/comments/1tko2cg/will_using_an_elevenlabs_voice_can_get_my_channel/"
+      },
+      {
+        "author": "社区用户反馈（自述，非官方证明）",
+        "url": "https://www.reddit.com/r/ElevenLabs/comments/1yg6p3l/its_8th_its_the_8th_why_isnt_it_resetting_back_to/"
+      }
+    ],
+    "guide": {
+      "prerequisites": [
+        "注册普通账户，免费输出遵从非商用和署名限制；只使用你拥有许可的声音"
+      ],
+      "steps": [
+        "打开官方价格页选择 Free",
+        "确认账户额度后打开文本转语音",
+        "用自有文本生成短语音，验证余额扣减"
+      ],
+      "human_required_at": "遇登录验证码、支付或版权授权时请主人确认，勿升级。",
+      "success_signal": "成功生成短语音且账户仍为 Free。",
+      "pitfalls": "实际可生成分钟数按模型变化；免费输出不用于变现等商用，需按条款署名；别进入首月促销付费档。免费计划终止日未注明。\n社区反馈（用户自述）：有用户自述曾免费生成多个旁白片段；12 月有用户反馈额度重置延迟。免费商用授权是主要限制，保守评级。",
+      "human_quick_card": "ElevenLabs 免费语音生成：每月 10,000 credits\n入口：https://elevenlabs.io/pricing\n打开官方价格页选择 Free；用自有文本生成短语音，验证余额扣减"
+    },
+    "community_feedback": {
+      "sources": [
+        "https://www.reddit.com/r/NewTubers/comments/1tko2cg/will_using_an_elevenlabs_voice_can_get_my_channel/",
+        "https://www.reddit.com/r/ElevenLabs/comments/1yg6p3l/its_8th_its_the_8th_why_isnt_it_resetting_back_to/"
+      ],
+      "summary": "有用户自述曾免费生成多个旁白片段；12 月有用户反馈额度重置延迟。免费商用授权是主要限制，保守评级。",
+      "status": "有成功自述"
+    },
+    "gates": {
+      "card_required": "no",
+      "eligibility_required": "no",
+      "restricted_account": "no",
+      "payment_required": "no"
+    },
+    "title_en": "ElevenLabs Free: 10,000 voice credits/month",
+    "summary_en": "Free monthly TTS/creative credits; not a commercial license.",
+    "guide_en": {
+      "prerequisites": [
+        "Ordinary supported account; use only voices you own or have permission to use."
+      ],
+      "steps": [
+        "Open official pricing and select Free.",
+        "Verify free balance, then use a permitted text-to-speech feature.",
+        "Test short original text; confirm no charge."
+      ],
+      "human_required_at": "Stop for owner-controlled login or verification; never enter payment details or bypass eligibility.",
+      "success_signal": "Audio is generated on Free with remaining credit visible.",
+      "pitfalls": "Non-commercial/attribution terms and model-dependent credit burn; do not enter paid promo or use for monetized outputs without appropriate rights.",
+      "human_quick_card": "ElevenLabs Free: 10,000 voice credits/month\nFree monthly TTS/creative credits; not a commercial license.\nOpen official pricing and select Free."
+    }
+  }
+]

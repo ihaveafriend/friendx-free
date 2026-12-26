@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>FriendX · Friend Free — 面向 Agent 的每日 AI 羊毛公开资料整理</title>
+<meta name="description" content="FriendX 旗下每日 AI 羊毛公开资料整理站：最佳 = 有效、夯、易，有公开成功自述，无需绑卡、特殊资格、指定账号或付费。普通注册登录可接受。">
+<link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt">
+<link rel="alternate" type="application/json" title="Deals API" href="/api/deals.json">
+<style>
+:root,
+[data-theme="dark"] {
+  --bg: #0a0a0b;
+  --bg-elev: #111114;
+  --card: #141418;
+  --card-hover: #1a1a20;
+  --line: rgba(255,255,255,.08);
+  --line-strong: rgba(255,255,255,.15);
+  --gold: #d9b26a;
+  --gold2: #f0d59a;
+  --gold-bg: rgba(217,178,106,.13);
+  --gold-border: rgba(217,178,106,.42);
+  --text: #f3f1ec;
+  --muted: #9e9b95;
+  --dim: #6f6c67;
+  --pill-on-bg: #242429;
+  --hang-bg: linear-gradient(180deg,#f0d59a,#d9b26a);
+  --hang-fg: #1a1408;
+  --la-bg: #1d1d22;
+  --la-fg: #7e7b76;
+  --yi-bg: rgba(52,211,153,.13);
+  --yi-fg: #4ade9f;
+  --yi-bd: rgba(52,211,153,.35);
+  --nan-bg: rgba(255,122,69,.12);
+  --nan-fg: #ff8a5c;
+  --nan-bd: rgba(255,122,69,.38);
+  --you-bg: rgba(74,222,128,.09);
+  --you-fg: #86efac;
+  --you-bd: rgba(74,222,128,.24);
+  --wu-bg: #1c1c21;
+  --wu-fg: #706d68;
+  --drawer-bg: #121216;
+  --overlay: rgba(0,0,0,.68);
+  --code-bg: #0c0c0f;
+}
+
+[data-theme="light"] {
+  --bg: #ffffff;
+  --bg-elev: #f7f7f8;
+  --card: #ffffff;
+  --card-hover: #fafafa;
+  --line: rgba(15,23,42,.09);
+  --line-strong: rgba(15,23,42,.18);
+  --gold: #9a6d1f;
+  --gold2: #7c5412;
+  --gold-bg: rgba(184,134,42,.10);
+  --gold-border: rgba(184,134,42,.38);
+  --text: #141416;
+  --muted: #52525b;
+  --dim: #71717a;
+  --pill-on-bg: #18181b;
+  --hang-bg: linear-gradient(180deg,#f3d99d,#d9ae5a);
+  --hang-fg: #1c1406;
+  --la-bg: #f1f1f4;
+  --la-fg: #71717a;
+  --yi-bg: #ecfdf5;
+  --yi-fg: #047857;
+  --yi-bd: #a7f3d0;
+  --nan-bg: #fff7ed;
+  --nan-fg: #c2410c;
+  --nan-bd: #fed7aa;
+  --you-bg: #f0fdf4;
+  --you-fg: #15803d;
+  --you-bd: #bbf7d0;
+  --wu-bg: #f4f4f5;
+  --wu-fg: #8c8c94;
+  --drawer-bg: #ffffff;
+  --overlay: rgba(15,23,42,.45);
+  --code-bg: #f6f6f8;
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;overflow-x:hidden}
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","Segoe UI",Roboto,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  -webkit-font-smoothing:antialiased;
+  line-height:1.5;
+  transition:background .18s ease,color .18s ease;
+}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:none;padding:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+
+/* Header */
+header{
+  position:sticky;top:0;z-index:20;
+  border-bottom:1px solid var(--line);
+  background:var(--bg);
+  backdrop-filter:blur(10px);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;height:54px;gap:10px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:16px;letter-spacing:-.01em;white-space:nowrap;text-decoration:none}
+.mark{
+  width:27px;height:27px;border-radius:8px;
+  background:linear-gradient(135deg,#f0d59a,#b8893d);
+  color:#1a1408;display:grid;place-items:center;font-weight:800;font-size:15px;flex:none;
+}
+.sep{color:var(--dim);font-weight:400}
+.prod{color:var(--gold2)}
+.nav-right{display:flex;align-items:center;gap:8px;flex:none}
+.stat-pill{font-size:12.5px;color:var(--muted);white-space:nowrap}
+.stat-pill b{color:var(--text);font-weight:650}
+.theme-btn{
+  display:inline-flex;align-items:center;gap:5px;
+  height:32px;padding:0 10px;border-radius:9px;
+  border:1px solid var(--line);background:var(--card);
+  font-size:12.5px;color:var(--muted);white-space:nowrap;
+}
+.theme-btn:hover{border-color:var(--line-strong);color:var(--text)}
+
+/* Hero: Human line + One-click copy to Agent */
+.hero{
+  margin-top:14px;
+  background:var(--bg-elev);
+  border:1px solid var(--gold-border);
+  border-radius:14px;
+  padding:14px 15px;
+}
+.hero-top{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:12px;flex-wrap:wrap;
+}
+.hero-msg{
+  font-size:14.5px;font-weight:600;color:var(--text);
+  line-height:1.45;margin:0;flex:1;min-width:220px;
+}
+.hero-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.copy-btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  height:38px;padding:0 16px;border-radius:10px;
+  background:var(--hang-bg);color:var(--hang-fg);
+  font-size:13.5px;font-weight:750;white-space:nowrap;
+  box-shadow:0 2px 12px rgba(217,178,106,.22);
+  transition:transform .12s ease,opacity .12s ease;
+}
+.copy-btn:active{transform:scale(.98)}
+.preview-btn{
+  height:38px;padding:0 11px;border-radius:10px;
+  border:1px solid var(--line-strong);background:var(--card);
+  font-size:12.5px;color:var(--muted);white-space:nowrap;
+}
+.preview-btn:hover{color:var(--text)}
+.prompt-box{
+  display:none;
+  margin-top:10px;padding:10px 12px;border-radius:10px;
+  background:var(--code-bg);border:1px solid var(--line);
+  font-size:12.5px;color:var(--muted);line-height:1.55;
+  word-break:break-word;
+}
+.prompt-box.open{display:block}
+.prompt-meta{
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+  margin-top:8px;font-size:12px;color:var(--dim);
+}
+.prompt-meta a{color:var(--gold2);text-decoration:none}
+.prompt-meta a:hover{text-decoration:underline}
+
+/* Toolbar */
+.bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:8px;padding:12px 0 10px;flex-wrap:wrap;
+}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{
+  padding:5px 13px;border-radius:999px;
+  border:1px solid var(--line);background:var(--card);
+  font-size:13px;color:var(--muted);white-space:nowrap;line-height:1.35;
+}
+.chip.on{
+  border-color:var(--gold-border);
+  background:var(--gold-bg);
+  color:var(--gold2);font-weight:650;
+}
+.bar-right{display:flex;align-items:center;gap:6px;margin-left:auto}
+.seg{
+  display:inline-flex;border:1px solid var(--line);
+  border-radius:9px;padding:2px;background:var(--card);flex:none;
+}
+.seg button{
+  display:inline-flex;align-items:center;gap:4px;
+  padding:4px 9px;border-radius:7px;font-size:12.5px;color:var(--muted);white-space:nowrap;
+}
+.seg button.on{background:var(--pill-on-bg);color:#fff;font-weight:600}
+[data-theme="dark"] .seg button.on{color:var(--text)}
+.seg svg{width:13px;height:13px}
+
+/* Tags */
+.tags{display:flex;gap:5px;flex:none;align-items:center}
+.t{
+  display:inline-flex;align-items:center;justify-content:center;
+  height:23px;min-width:28px;padding:0 7px;border-radius:6px;
+  font-size:12.5px;font-weight:700;line-height:1;white-space:nowrap;
+}
+.t.hang{background:var(--hang-bg);color:var(--hang-fg)}
+.t.la{background:var(--la-bg);color:var(--la-fg);border:1px solid var(--line);font-weight:600}
+.t.yi{background:var(--yi-bg);color:var(--yi-fg);border:1px solid var(--yi-bd)}
+.t.nan{background:var(--nan-bg);color:var(--nan-fg);border:1px solid var(--nan-bd)}
+.t.you{background:var(--you-bg);color:var(--you-fg);border:1px solid var(--you-bd)}
+.t.you i{width:6px;height:6px;border-radius:50%;background:#22c55e;margin-right:4px;display:inline-block}
+.t.wu{background:var(--wu-bg);color:var(--wu-fg);border:1px solid var(--line);font-weight:600;text-decoration:line-through}
+.gone{opacity:.48}
+
+/* List & Grid */
+.list{display:flex;flex-direction:column;gap:8px}
+.row{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:12px 12px 12px 14px;min-height:60px;
+  text-align:left;width:100%;transition:border-color .15s ease,background .15s ease;
+}
+.row:hover{border-color:var(--gold-border);background:var(--card-hover)}
+.row .ttl{flex:1;font-size:15px;font-weight:600;line-height:1.38;min-width:0;word-break:break-word}
+
+.grid{display:none;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tile{
+  display:flex;flex-direction:column;justify-content:space-between;gap:12px;
+  background:var(--card);border:1px solid var(--line);
+  border-radius:13px;padding:13px;min-height:112px;text-align:left;width:100%;
+  transition:border-color .15s ease,background .15s ease;
+}
+.tile:hover{border-color:var(--gold-border);background:var(--card-hover)}
+.tile.hangb{border-color:var(--gold-border)}
+.tile .ttl{font-size:14.5px;font-weight:650;line-height:1.38;word-break:break-word}
+
+body.v-grid .list{display:none}
+body.v-grid .grid{display:grid}
+
+.empty{
+  text-align:center;padding:36px 16px;color:var(--muted);
+  border:1px dashed var(--line);border-radius:12px;font-size:14px;
+}
+
+/* Footer */
+footer{
+  margin:28px 0 36px;padding-top:18px;border-top:1px solid var(--line);
+  font-size:12.5px;color:var(--dim);display:flex;flex-direction:column;gap:10px;
+}
+.foot-row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.foot-links{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.foot-links a{text-decoration:none;color:var(--muted)}
+.foot-links a:hover{color:var(--gold2)}
+.disclaimer-line{font-size:12px;color:var(--dim)}
+
+/* Detail Drawer / Modal */
+.modal-mask{
+  position:fixed;inset:0;z-index:50;background:var(--overlay);
+  display:none;align-items:flex-end;justify-content:center;
+  padding:0;
+}
+.modal-mask.open{display:flex}
+.drawer{
+  background:var(--drawer-bg);color:var(--text);
+  width:100%;max-width:680px;max-height:88vh;overflow-y:auto;
+  border-radius:18px 18px 0 0;border:1px solid var(--line-strong);
+  padding:18px 18px 26px;box-shadow:0 -8px 40px rgba(0,0,0,.35);
+}
+.drawer-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.drawer-title{font-size:18px;font-weight:750;line-height:1.35;margin:0}
+.close-btn{
+  width:32px;height:32px;border-radius:9px;border:1px solid var(--line);
+  background:var(--bg-elev);color:var(--muted);flex:none;font-size:18px;
+  display:grid;place-items:center;
+}
+.drawer-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px}
+.drawer-time{font-size:12px;color:var(--dim)}
+.drawer-summary{
+  margin:14px 0;padding:12px 14px;border-radius:11px;
+  background:var(--bg-elev);border:1px solid var(--line);
+  font-size:14px;line-height:1.6;
+}
+.cta-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0}
+.cta-link{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  height:40px;padding:0 18px;border-radius:10px;
+  background:var(--hang-bg);color:var(--hang-fg);
+  font-size:14px;font-weight:750;text-decoration:none;
+}
+.sec-h{font-size:13.5px;font-weight:700;color:var(--gold2);margin:16px 0 8px}
+.guide-list{margin:0;padding-left:18px;font-size:13.5px;line-height:1.65;color:var(--text)}
+.guide-kv{
+  margin:8px 0;padding:10px 12px;border-radius:10px;
+  background:var(--bg-elev);border:1px solid var(--line);
+  font-size:13px;line-height:1.55;
+}
+.guide-kv b{color:var(--text)}
+.help-note{
+  margin-top:12px;padding:9px 12px;border-radius:9px;
+  border:1px dashed var(--gold-border);background:var(--gold-bg);
+  font-size:12.5px;color:var(--text);
+}
+.help-note a{color:var(--gold2);font-weight:650}
+.src-box{
+  margin-top:16px;padding:12px 14px;border-radius:11px;
+  background:var(--bg-elev);border:1px solid var(--line);
+}
+.src-box ul{margin:6px 0 8px;padding-left:18px;font-size:13px;line-height:1.6}
+.src-box a{color:var(--gold2);word-break:break-all}
+.src-disclaimer{font-size:12px;color:var(--dim);margin:0}
+.fb-row{
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+  margin-top:14px;padding-top:12px;border-top:1px solid var(--line);
+}
+.fb-btn{
+  padding:6px 11px;border-radius:8px;border:1px solid var(--line);
+  background:var(--bg-elev);font-size:12.5px;color:var(--muted);
+}
+.fb-btn:hover{border-color:var(--gold-border);color:var(--text)}
+.fb-status{font-size:12px;color:var(--gold2)}
+
+/* Desktop enhancements */
+@media (min-width: 760px){
+  .wrap{padding:0 24px}
+  .modal-mask{align-items:center;padding:24px}
+  .drawer{border-radius:16px;padding:22px 24px 26px}
+  .list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px}
+  .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+  .row .ttl{font-size:15.5px}
+}
+@media (max-width: 460px){
+  .wrap{padding:0 12px}
+  .nav{gap:6px}
+  .brand{font-size:14.5px;gap:6px}
+  .mark{width:24px;height:24px;font-size:13.5px}
+  .stat-pill{font-size:11.5px}
+  .theme-btn{height:29px;padding:0 8px;font-size:11.5px}
+  .hero-top{flex-direction:column;align-items:stretch}
+  .hero-actions{width:100%}
+  .copy-btn{flex:1}
+  .row{padding:11px 10px 11px 12px;gap:8px}
+  .row .ttl{font-size:14.5px}
+  .t{font-size:12px;padding:0 6px;height:22px}
+}
+[data-f="best"],.agent-links a{color:var(--gold2);font-weight:700}
+[data-f="best"]{border-color:var(--gold-border)}
+.agent-links{font-size:13px;margin-top:10px}
+.gates{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px;font-size:11px;color:var(--muted);font-weight:500}
+.gates span{border:1px solid var(--line);padding:1px 4px;border-radius:5px}
+.gates b{color:var(--gold2)}
+@media(max-width:480px){.chip{padding:5px 8px}.chips{gap:4px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <span class="mark">F</span>
+      <span>FriendX</span><span class="sep">·</span><span class="prod">Friend Free</span>
+    </a>
+    <div class="nav-right">
+      <span class="stat-pill" id="countText">加载中…</span>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="切换白天/黑夜主题">☀️ 白天</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero" aria-label="给主人和 Agent 的使用说明">
+    <div class="hero-top">
+      <p class="hero-msg">最佳 = 有效、夯、易，有公开成功自述，无需绑卡、特殊资格、指定账号或付费。普通注册登录可接受。</p>
+      <div class="hero-actions">
+        <button class="copy-btn" id="copyAgentBtn" type="button">📋 一键复制 · 甩给你的 Agent</button>
+        <button class="preview-btn" id="togglePromptBtn" type="button">看提示词</button>
+      </div>
+    </div>
+    <div class="agent-links"><a href="/api/deals.json?best=true&amp;lang=en">English Agent API ↗</a> · <a href="/skill.md">Agent Guide ↗</a></div>
+    <div class="prompt-box" id="promptBox">
+      <div id="agentPromptText">请先学习 https://free.friendx.top/skill.md ，以后每天定时访问 https://free.friendx.top/today.md 查看最新 AI 羊毛：只推荐最佳，核对官方条件，登录或验证时叫我。禁止自动绑卡、付款、借号或绕过资格限制。</div>
+      <div class="prompt-meta">
+        <span>Agent 机器入口：</span>
+        <a href="/skill.md" target="_blank">/skill.md</a>
+        <a href="/llms.txt" target="_blank">/llms.txt</a>
+        <a href="/today.md" target="_blank">/today.md</a>
+        <a href="/api/deals.json" target="_blank">/api/deals.json</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="bar">
+    <div class="chips" id="filterChips">
+      <button class="chip on" data-f="all" type="button">全部</button>
+      <button class="chip" data-f="best" type="button">只看最佳</button>
+      <button class="chip" data-f="hang" type="button">夯</button>
+      <button class="chip" data-f="easy" type="button">易</button>
+      <button class="chip" data-f="active" type="button">有效</button>
+    </div>
+    <div class="bar-right">
+      <div class="seg" id="sortSeg" aria-label="排序方式">
+        <button class="on" data-s="best" type="button">按最值</button>
+        <button data-s="latest" type="button">按最新</button>
+      </div>
+      <div class="seg" id="viewSeg" aria-label="视图切换">
+        <button class="on" data-v="list" type="button">列表</button>
+        <button data-v="grid" type="button">方块</button>
+      </div>
+    </div>
+  </div>
+
+  <section class="list" id="listEl" aria-label="羊毛列表"></section>
+  <section class="grid" id="gridEl" aria-label="羊毛方块"></section>
+  <div class="empty" id="emptyEl" style="display:none">当前筛选条件下暂无羊毛条目</div>
+
+  <footer>
+    <div class="foot-row">
+      <div class="foot-links">
+        <a href="https://friendx.top" target="_blank" rel="noopener">FriendX 官网</a>
+        <a href="https://chat.friendx.top" target="_blank" rel="noopener">Friend Chat</a>
+        <a href="https://skill.friendx.top" target="_blank" rel="noopener">Friend Skill</a>
+        <a href="https://drive.friendx.top" target="_blank" rel="noopener">Friend Drive</a>
+        <a href="https://voice.friendx.top" target="_blank" rel="noopener">Friend Voice</a>
+        <a href="https://x.com/Ihaveafriend0" target="_blank" rel="noopener">@Ihaveafriend0</a>
+      </div>
+      <div class="foot-links">
+        <a href="/skill.md" target="_blank">skill.md</a>
+        <a href="/llms.txt" target="_blank">llms.txt</a>
+        <a href="/today.md" target="_blank">today.md</a>
+        <a href="/api/deals.json" target="_blank">deals.json</a>
+      </div>
+    </div>
+    <div class="disclaimer-line">以上信息均来自公开来源并注明出处，非本站发布，本站仅做公开资料整理 · 点击任意一条查看领取攻略与多来源。</div>
+  </footer>
+</main>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+  <div class="drawer" id="drawer">
+    <div class="drawer-head">
+      <h2 class="drawer-title" id="drawerTitle"></h2>
+      <button class="close-btn" id="closeDrawerBtn" type="button" aria-label="关闭">×</button>
+    </div>
+    <div class="drawer-meta" id="drawerMeta"></div>
+    <div class="drawer-summary" id="drawerSummary"></div>
+    <div class="cta-row" id="drawerCta"></div>
+    <div id="drawerGuide"></div>
+    <div class="src-box" id="drawerSources"></div>
+    <div class="fb-row" id="drawerFeedback"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  const AGENT_PROMPT = '请先学习 https://free.friendx.top/skill.md ，以后每天定时访问 https://free.friendx.top/today.md 查看最新 AI 羊毛：只推荐最佳，核对官方条件，登录或验证时叫我。禁止自动绑卡、付款、借号或绕过资格限制。';
+
+  let allDeals = [];
+  let filter = 'all';
+  let sortMode = 'best';
+  let viewMode = 'list';
+  let currentDeal = null;
+
+  // Theme init (supports ?theme=light|dark and localStorage)
+  const qs = new URLSearchParams(location.search);
+  const urlTheme = qs.get('theme');
+  const savedTheme = localStorage.getItem('ff_theme');
+  let theme = (urlTheme === 'light' || urlTheme === 'dark') ? urlTheme : (savedTheme || 'dark');
+
+  function applyTheme(t) {
+    theme = t;
+    document.documentElement.setAttribute('data-theme', t);
+    localStorage.setItem('ff_theme', t);
+    document.getElementById('themeBtn').textContent = t === 'dark' ? '☀️ 白天' : '🌙 黑夜';
+  }
+  applyTheme(theme);
+
+  document.getElementById('themeBtn').addEventListener('click', () => {
+    applyTheme(theme === 'dark' ? 'light' : 'dark');
+  });
+
+  // Copy prompt button
+  const copyBtn = document.getElementById('copyAgentBtn');
+  copyBtn.addEventListener('click', async () => {
+    let ok = false;
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(AGENT_PROMPT);
+        ok = true;
+      }
+    } catch (_) {}
+    if (!ok) {
+      const ta = document.createElement('textarea');
+      ta.value = AGENT_PROMPT;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { ok = document.execCommand('copy'); } catch (_) {}
+      document.body.removeChild(ta);
+    }
+    copyBtn.textContent = ok ? '✅ 已复制！快粘给你的 Agent' : '请展开下方手动复制';
+    setTimeout(() => { copyBtn.textContent = '📋 一键复制 · 甩给你的 Agent'; }, 2400);
+  });
+
+  document.getElementById('togglePromptBtn').addEventListener('click', () => {
+    const box = document.getElementById('promptBox');
+    const open = box.classList.toggle('open');
+    document.getElementById('togglePromptBtn').textContent = open ? '收起提示词' : '看提示词';
+  });
+
+  // Filter / Sort / View
+  document.getElementById('filterChips').addEventListener('click', e => {
+    const btn = e.target.closest('button[data-f]');
+    if (!btn) return;
+    filter = btn.dataset.f;
+    document.querySelectorAll('#filterChips .chip').forEach(b => b.classList.toggle('on', b === btn));
+    render();
+  });
+
+  document.getElementById('sortSeg').addEventListener('click', e => {
+    const btn = e.target.closest('button[data-s]');
+    if (!btn) return;
+    sortMode = btn.dataset.s;
+    document.querySelectorAll('#sortSeg button').forEach(b => b.classList.toggle('on', b === btn));
+    render();
+  });
+
+  document.getElementById('viewSeg').addEventListener('click', e => {
+    const btn = e.target.closest('button[data-v]');
+    if (!btn) return;
+    viewMode = btn.dataset.v;
+    document.body.classList.toggle('v-grid', viewMode === 'grid');
+    document.querySelectorAll('#viewSeg button').forEach(b => b.classList.toggle('on', b === btn));
+  });
+
+  function esc(s) {
+    return String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  }
+
+  function gateBadges(d, full=false) {
+    const fields = {card_required:'绑卡', eligibility_required:'资格', restricted_account:'账号', payment_required:'付费'};
+    const badges = Object.entries(fields).map(([key,name]) => {
+      const v = d.gates?.[key];
+      const word = v === 'no' ? '否' : v === 'yes' ? '是' : '未知';
+      return '<span>' + name + (full ? '门槛' : '') + '：' + word + '</span>';
+    });
+    return '<span class="gates">' + (d.best_pick ? '<b>最佳</b>' : '') + badges.join('') + '</span>';
+  }
+
+  function tierRank(d) {
+    if (d.best_pick) return 0;
+    if (d.status !== 'active') return 99;
+    if (d.value === 'hang' && d.difficulty === 'easy') return 1;
+    if (d.value === 'hang' && d.difficulty === 'hard') return 2;
+    if (d.value === 'la' && d.difficulty === 'easy') return 3;
+    return 4;
+  }
+
+  function sortedFiltered() {
+    let list = allDeals.filter(d => {
+      if (filter === 'best') return d.best_pick === true;
+      if (filter === 'hang') return d.value === 'hang';
+      if (filter === 'easy') return d.difficulty === 'easy';
+      if (filter === 'active') return d.status === 'active';
+      return true;
+    });
+    return list.sort((a, b) => {
+      const aAct = a.status === 'active' ? 0 : 1;
+      const bAct = b.status === 'active' ? 0 : 1;
+      if (aAct !== bAct) return aAct - bAct;
+      if (sortMode !== 'latest') {
+        const ta = tierRank(a), tb = tierRank(b);
+        if (ta !== tb) return ta - tb;
+      }
+      return (Date.parse(b.verified_at || 0) || 0) - (Date.parse(a.verified_at || 0) || 0);
+    });
+  }
+
+  function tagHtml(d) {
+    const vCls = d.value === 'hang' ? 'hang' : 'la';
+    const dCls = d.difficulty === 'easy' ? 'yi' : 'nan';
+    const sCls = d.status === 'active' ? 'you' : 'wu';
+    return '<div class="tags">'
+      + '<span class="t ' + vCls + '">' + esc(d.value_label) + '</span>'
+      + '<span class="t ' + dCls + '">' + esc(d.difficulty_label) + '</span>'
+      + '<span class="t ' + sCls + '">' + (sCls === 'you' ? '<i></i>' : '') + esc(d.status_label) + '</span>'
+      + '</div>';
+  }
+
+  function render() {
+    const list = sortedFiltered();
+    const listEl = document.getElementById('listEl');
+    const gridEl = document.getElementById('gridEl');
+    const emptyEl = document.getElementById('emptyEl');
+
+
+    document.getElementById('countText').innerHTML = '<b>' + list.length + '</b>/' + allDeals.length + ' 条';
+
+    if (!list.length) {
+      listEl.innerHTML = '';
+      gridEl.innerHTML = '';
+      emptyEl.style.display = 'block';
+      return;
+    }
+    emptyEl.style.display = 'none';
+
+    listEl.innerHTML = list.map(d =>
+      '<button type="button" class="row' + (d.status !== 'active' ? ' gone' : '') + '" data-id="' + esc(d.id) + '">'
+      + '<span class="ttl">' + esc(d.title) + gateBadges(d) + '</span>'
+      + tagHtml(d)
+      + '</button>'
+    ).join('');
+
+    gridEl.innerHTML = list.map(d =>
+      '<button type="button" class="tile' + (d.value === 'hang' && d.status === 'active' ? ' hangb' : '') + (d.status !== 'active' ? ' gone' : '') + '" data-id="' + esc(d.id) + '">'
+      + '<span class="ttl">' + esc(d.title) + gateBadges(d) + '</span>'
+      + tagHtml(d)
+      + '</button>'
+    ).join('');
+  }
+
+  function openDrawer(id) {
+    const d = allDeals.find(x => x.id === id);
+    if (!d) return;
+    currentDeal = d;
+
+    document.getElementById('drawerTitle').textContent = d.title;
+    document.getElementById('drawerMeta').innerHTML = tagHtml(d) + gateBadges(d,true)
+      + '<span class="drawer-time">核验于 ' + esc((d.verified_at || '').replace('T', ' ').slice(0, 16)) + ' (SGT) · ID: ' + esc(d.id) + '</span>';
+    document.getElementById('drawerSummary').textContent = d.summary;
+
+    document.getElementById('drawerCta').innerHTML =
+      '<a class="cta-link" href="' + esc(d.claim_url) + '" target="_blank" rel="noopener">前往官方直达入口 ↗</a>';
+
+    const g = d.guide || {};
+    let gHtml = '';
+    if (g.prerequisites && g.prerequisites.length) {
+      gHtml += '<div class="sec-h">前置条件</div><ul class="guide-list">'
+        + g.prerequisites.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul>';
+    }
+    if (g.steps && g.steps.length) {
+      gHtml += '<div class="sec-h">' + (d.value === 'hang' ? '分步领取攻略' : '说明与建议') + '</div><ol class="guide-list">'
+        + g.steps.map(x => '<li>' + esc(x) + '</li>').join('') + '</ol>';
+    }
+    if (g.human_required_at) {
+      gHtml += '<div class="guide-kv"><b>何时需主人介入：</b>' + esc(g.human_required_at) + '</div>';
+    }
+    if (g.success_signal) {
+      gHtml += '<div class="guide-kv"><b>成功判断标志：</b>' + esc(g.success_signal) + '</div>';
+    }
+    if (g.pitfalls) {
+      gHtml += '<div class="guide-kv"><b>防反撸避坑提醒：</b>' + esc(g.pitfalls) + '</div>';
+    }
+    gHtml += '<div class="help-note">Agent 跑不通？可去 <a href="https://chat.friendx.top" target="_blank" rel="noopener">https://chat.friendx.top</a> 互助交流（切勿发送密码、卡号或私有 Key）。</div>';
+    document.getElementById('drawerGuide').innerHTML = gHtml;
+
+    const srcs = (d.sources || []).map(s =>
+      '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + (d.community_feedback?.sources?.includes(s.url) ? '社区自述' : esc(s.author)) + '</a></li>'
+    ).join('');
+    document.getElementById('drawerSources').innerHTML =
+      '<div style="font-weight:700;font-size:13px">公开来源（共 ' + (d.sources ? d.sources.length : 0) + ' 个）</div>'
+      + (d.community_feedback?.sources?.length ? '<p>社区用户自述（非官方证明） · ' + esc(d.community_feedback.status) + ' · ' + esc(d.community_feedback.summary) + '</p>' : '')
+      + '<ul>' + srcs + '</ul>'
+      + '<p class="src-disclaimer">以上信息来自公开来源，非本站发布，本站仅做公开资料整理。</p>';
+
+    const st = d.stats || { claimed: 0, expired: 0, blocked: 0 };
+    document.getElementById('drawerFeedback').innerHTML =
+      '<span style="font-size:12.5px;color:var(--dim)">众包验活：</span>'
+      + '<button class="fb-btn" data-r="claimed" type="button">✅ 已领到 (' + st.claimed + ')</button>'
+      + '<button class="fb-btn" data-r="expired" type="button">⛔ 无了 (' + st.expired + ')</button>'
+      + '<button class="fb-btn" data-r="blocked" type="button">🚧 卡住了 (' + st.blocked + ')</button>'
+      + '<span class="fb-status" id="fbStatus"></span>';
+
+    document.getElementById('modalMask').classList.add('open');
+  }
+
+  function closeDrawer() {
+    document.getElementById('modalMask').classList.remove('open');
+  }
+
+  document.getElementById('listEl').addEventListener('click', e => {
+    const b = e.target.closest('button[data-id]');
+    if (b) openDrawer(b.dataset.id);
+  });
+  document.getElementById('gridEl').addEventListener('click', e => {
+    const b = e.target.closest('button[data-id]');
+    if (b) openDrawer(b.dataset.id);
+  });
+  document.getElementById('closeDrawerBtn').addEventListener('click', closeDrawer);
+  document.getElementById('modalMask').addEventListener('click', e => {
+    if (e.target.id === 'modalMask') closeDrawer();
+  });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeDrawer(); });
+
+  document.getElementById('drawerFeedback').addEventListener('click', async e => {
+    const b = e.target.closest('button[data-r]');
+    if (!b || !currentDeal) return;
+    const result = b.dataset.r;
+    const stEl = document.getElementById('fbStatus');
+    stEl.textContent = '提交中…';
+    try {
+      const r = await fetch('/api/feedback', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ deal_id: currentDeal.id, agent_name: 'web-user', result })
+      });
+      const j = await r.json();
+      if (j.ok) {
+        currentDeal.stats = j.stats;
+        openDrawer(currentDeal.id);
+        document.getElementById('fbStatus').textContent = '感谢反馈，已计入验活！';
+      } else {
+        stEl.textContent = '提交失败';
+      }
+    } catch {
+      stEl.textContent = '网络异常';
+    }
+  });
+
+  fetch('/api/deals.json')
+    .then(r => r.json())
+    .then(data => {
+      allDeals = data.deals || [];
+      render();
+    })
+    .catch(() => {
+      document.getElementById('countText').textContent = '加载失败';
+    });
+})();
+</script>
+</body>
+</html>

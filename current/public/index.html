@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Friend Free · 每日 AI 羊毛核验</title>
+<meta name="description" content="对照官方页面，核实 AI 免费权益、领取门槛与续费风险。">
+<link rel="icon" href="logo.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><nav><img src="logo.svg" width="34" alt=""><b>Friend <span>Free</span></b>
+<a href="https://friendx.top">返回 FriendX <i data-icon="out"></i></a>
+<button id="theme" aria-label="切换暗黑模式"></button></nav></header>
+<main>
+<section class="hero">
+<div class="ticker"><em></em>今日更新 <strong id="today">…</strong> 条</div>
+<h1>AI 羊毛，<span>值不值？</span></h1>
+<p>逐条核对官方信息，看清免费额度、门槛与坑点。</p>
+<img src="sheep.svg" alt="">
+</section>
+<div class="bar">
+<div class="tabs"><button id="daily" aria-pressed="true"><i data-icon="date"></i>今日更新</button><button id="groups" aria-pressed="false"><i data-icon="grid"></i>按分类</button></div>
+<div role="status" id="count"></div>
+</div>
+<section class="filters" aria-label="筛选">
+<label class="search"><i data-icon="search"></i><input id="keyword" type="search" aria-label="关键词" placeholder="搜索标题、用途或坑点…"></label>
+<select id="vendor" aria-label="按厂商"><option value="">全部厂商</option></select>
+<label><input id="worth" type="checkbox">只看值得撸</label>
+<label><input id="nocard" type="checkbox">免绑卡</label>
+<button id="reset"><i data-icon="reset"></i>重置</button>
+</section>
+<div id="categories" hidden></div>
+<div id="results"></div>
+</main>
+<footer><a href="https://x.com/Ihaveafriend0" target="_blank" rel="noopener noreferrer">FriendX / @Ihaveafriend0</a><span>信息以官方页面为准，注意绑卡与续费风险。</span></footer>
+<template id="item">
+<article>
+<div class="meta"><img width="24" height="24" alt=""><b></b><small></small><strong></strong></div>
+<h3></h3><p class="claim"></p><p class="use"></p>
+<dl></dl>
+<div class="deadline"><i data-icon="clock"></i>截止时间<span></span></div>
+<div class="bottom"><div><a class="source" target="_blank" rel="noopener noreferrer"></a><small></small></div>
+<a class="official" target="_blank" rel="noopener noreferrer">官方直达<i data-icon="out"></i></a></div>
+</article>
+</template>
+</body></html>

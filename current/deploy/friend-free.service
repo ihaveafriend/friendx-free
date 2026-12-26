@@ -1,0 +1,17 @@
+[Unit]
+Description=Friend Free
+After=network.target
+
+[Service]
+WorkingDirectory=/opt/friend-free/current
+ExecStart=/usr/bin/python3 -B /opt/friend-free/current/scripts/serve.py
+DynamicUser=yes
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

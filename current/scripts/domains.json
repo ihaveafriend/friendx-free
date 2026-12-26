@@ -1,0 +1,11 @@
+{
+  "github": "github.com",
+  "cloudflare": "developers.cloudflare.com",
+  "microsoftazure": "azure.microsoft.com",
+  "huggingface": "huggingface.co",
+  "openai": "help.openai.com",
+  "claude": "claude.com",
+  "googlegemini": "aistudio.google.com",
+  "googlecloud": "docs.cloud.google.com",
+  "deepseek": "api-docs.deepseek.com"
+}
