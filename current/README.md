@@ -36,7 +36,7 @@ python3 scripts/manage.py build
 
 ## 独立部署（供 Dot 在 VPS 执行）
 
-1. 先从部署机检查 free.friendx.top 的 A 记录应为 107.174.108.41，核对 AAAA、现有站点基线、证书 SAN 与 3940 端口。缺 DNS 先报 CTO，由 Dot 协调 Porkbun 记录。若端口占用，选邻近空闲端口并同步修改 scripts/serve.py、反代及验收命令。用 nginx -T 确认 conf.d 已加载且无重名虚拟主机。优先使用现有覆盖该子域的证书，必要时按现有体系单独签发。将模板两行证书路径换为实际路径。
+1. 先从部署机检查 free.friendx.top 的 A 记录与 friendx.top 的 A 记录是否一致，核对 AAAA、现有站点基线、证书 SAN 与 3940 端口。缺 DNS 先报 CTO，由 Dot 协调 Porkbun 记录。若端口占用，选邻近空闲端口并同步修改 scripts/serve.py、反代及验收命令。用 nginx -T 确认 conf.d 已加载且无重名虚拟主机。优先使用现有覆盖该子域的证书，必要时按现有体系单独签发。将模板两行证书路径换为实际路径。
 2. 核对压缩包 SHA256。以下为首次安装示例，以管理员身份在包所在目录执行。若目录、服务或配置已存在，先停止操作核对归属。解压后路径需可供 systemd 动态用户读取。
 
 ```sh
